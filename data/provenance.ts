@@ -1,4 +1,6 @@
 import { type DataKey, type Provenance } from '../src/shared';
+import intelligenceUpdate from './2026-10-28-aa-v5-benchmarks.json';
+import agentUpdate from './2026-10-28-agent-v2-benchmarks.json';
 
 const checkedDate = '2026-10-10';
 const modelKeys: DataKey[] = ['intelligence', 'hle', 'gdpval', 'automation', 'scicode', 'terminal_model', 'input_price', 'output_price'];
@@ -20,7 +22,7 @@ const modelSources: Record<string, string> = {
   'gpt-6-1-sol': 'https://artificialanalysis.ai/models/comparisons/gpt-6-1-sol-vs-claude-opus-5-5',
   'gpt-6-sol': 'https://artificialanalysis.ai/models/comparisons/gpt-6-sol-vs-claude-opus-5-5',
   'gpt-5-6-sol': 'https://artificialanalysis.ai/models/comparisons/gpt-5-6-sol-vs-claude-opus-5-5',
-  'gpt-5-6-terra': 'https://artificialanalysis.ai/models/comparisons/gpt-5-6-terra-vs-claude-opus-5-5',
+  'gpt-6-1-terra': 'https://artificialanalysis.ai/models/comparisons/gpt-6-1-terra-vs-claude-opus-5-5',
   'gpt-6-luna': 'https://artificialanalysis.ai/models/comparisons/gpt-6-luna-vs-claude-opus-5-5',
   'gpt-5-6-luna': 'https://artificialanalysis.ai/models/comparisons/gpt-5-6-luna-vs-claude-opus-5-5',
   'gemini-4-argon': 'https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-claude-opus-5-5',
@@ -105,3 +107,41 @@ export const provenance: Record<string, Partial<Record<DataKey, Provenance>>> = 
     ...fields(agentKeys, agentSources['qwen3-8-max-0902'], agentMethodology, { harness: 'Claude Code', notes: 'AA labels this tested agent variant Qwen3.8 Max without the 0902 suffix; the table retains that version caveat.' })
   }
 } as Record<string, Partial<Record<DataKey, Provenance>>>;
+
+provenance['gpt-6-1-terra'] = {
+  ...provenance['gpt-6-1-terra'],
+  ...fields(['automation', 'terminal_model'], modelSources['gpt-6-1-terra'], modelMethodology, {
+    checkedDate: intelligenceUpdate.checkedDate, effort: 'max', status: 'Published',
+    notes: 'Published GPT-6.1 Terra (Max) model results. This is not a Codex harness result.'
+  }),
+  ...fields(['input_price', 'output_price'], 'https://developers.openai.com/api/docs/models/gpt-6.1-terra', modelMethodology, {
+    source: 'OpenAI', checkedDate: intelligenceUpdate.checkedDate,
+    notes: 'Standard API price per million tokens: $1 input / $5 output.'
+  })
+};
+
+// Current benchmark metadata is kept separate from historical model and agent sources.
+for (const model of intelligenceUpdate.models) {
+  for (const [key, value] of Object.entries(model.scores)) {
+    provenance[model.id][key as DataKey] = {
+      source: 'Artificial Analysis', sourceUrl: model.sourceUrl,
+      methodologyUrl: intelligenceUpdate.methodologyUrl, checkedDate: intelligenceUpdate.checkedDate,
+      status: value === null ? 'Not published' : 'Published',
+      notes: 'AA v5.0 snapshot. Selected model column: ' + model.modelColumn + '. ' +
+        (value === null ? 'No value displayed on the source at checking time; the reason and publication schedule are unknown.' : 'Published display value; the overall index is not recomputed from rounded component scores.')
+    };
+  }
+}
+
+for (const model of agentUpdate.models) {
+  for (const [key, value] of Object.entries({ ...model.scores, harness: model.agent })) {
+    provenance[model.id][key as DataKey] = {
+      source: 'Artificial Analysis', sourceUrl: model.sourceUrl,
+      methodologyUrl: agentUpdate.methodologyUrl, checkedDate: agentUpdate.checkedDate,
+      harness: model.agent ?? undefined,
+      effort: model.modelVariant?.match(/\(([^)]+)\)$/)?.[1],
+      status: value === null ? 'Not published' : 'Published',
+      notes: `Coding Agent Index v2.0. Selected configuration: ${model.agent ?? 'No matching configuration'} / ${model.modelVariant ?? model.id}. ${model.notes}`
+    };
+  }
+}

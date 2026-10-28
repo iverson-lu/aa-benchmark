@@ -1,6 +1,7 @@
 import { metrics, type DataKey, type Model, type Provenance } from './shared';
 import { numeric } from './analysis';
 import { element, formatMetric } from './dom';
+import { column } from './views';
 
 export function details(model: Model, key: DataKey): Provenance | undefined {
   const value = model[key];
@@ -32,7 +33,7 @@ export function addProvenance(target: HTMLElement, model: Model, keys: DataKey[]
     panel.append(element('h3', '', 'Data provenance'), close);
     for (const key of known) {
       const metadata = details(model, key)!;
-      const metric = metrics.find(metric => metric.key === key);
+      const metric = metrics.some(metric => metric.key === key) ? column(key as import('./shared').MetricKey, model.snapshotVersion === '4.3.2') : undefined;
       const raw = model[key];
       const score = key === 'harness' ? model.harness ?? '—' : key === 'input_price' || key === 'output_price' ? `$${model[key]} / 1M tokens` : formatMetric(key, numeric(model[key]));
       const block = element('dl');

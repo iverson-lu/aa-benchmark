@@ -55,6 +55,7 @@ thead tr:not(.header-groups) th{top:31px;}
 .head-meta{background:linear-gradient(180deg,#50657d,#394d64)!important;}
 .head-aa{background:linear-gradient(180deg,#1b5da8,#154780)!important;}
 .head-model{background:linear-gradient(180deg,#168396,#116a7b)!important;}
+.head-legacy{background:linear-gradient(180deg,#776d8b,#5c536e)!important;}
 .head-agent{background:linear-gradient(180deg,#34865f,#286e4e)!important;}
 
 .logo.xiaomi{color:#F56600!important}

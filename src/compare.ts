@@ -11,13 +11,13 @@ export function renderComparison(dialog: HTMLDialogElement, models: Model[], der
   const summaries = element('div', 'comparison-summary');
   const sameCoverage = agentKeys.every(key => models.every(model => (numeric(model[key]) !== null) === (numeric(models[0]?.[key]) !== null)));
   // With no official model aggregate, only declare a capability winner with
-  // complete coverage and dominance across all five individual model metrics.
+  // complete coverage and dominance across all nine v5.0 component metrics.
   const bestCapability = models.length >= 2 && models.every(model => capabilityKeys.every(key => numeric(model[key]) !== null))
     ? models.filter(model => models.every(other => capabilityKeys.every(key => numeric(model[key])! >= numeric(other[key])!))) : [];
   const config: [string, Model[], string][] = [
     ['Best Overall', winners(models, model => numeric(model.intelligence)), 'AA Intelligence'],
-    ['Best Model Capability', bestCapability, 'Dominates across 5 model benchmarks; otherwise no single winner'],
-    ['Best Coding Agent', sameCoverage ? winners(models, model => derived.get(model.id)!.agentIndex) : [], 'AA Coding Agent Index v1.5 · official formula recomputation · 3/3 metrics required'],
+    ['Best Model Capability', bestCapability, 'Dominates across all 9 v5.0 benchmarks; otherwise no single winner'],
+    ['Best Coding Agent', sameCoverage ? winners(models, model => derived.get(model.id)!.agentIndex) : [], 'AA Coding Agent Index v2.0 · official formula recomputation · 3/3 metrics required'],
     ['Lowest Cost / Task', winners(models, model => numeric(model.cost_per_task), true), 'Reported task cost'],
     ['Lowest Tokens / Task', winners(models, model => numeric(model.tokens_per_task), true), 'Reported task token usage'],
     ['Best Value', sameCoverage ? winners(models, model => derived.get(model.id)!.value) : [], 'Internal Value Index; requires matching metric coverage']
@@ -59,11 +59,11 @@ export function renderComparison(dialog: HTMLDialogElement, models: Model[], der
       node.append(element('h4', '', `${metric.label} · ${metric.unit}`), row);
     }
   }
-  benchmarks('Model Capability', ['intelligence', ...capabilityKeys], 'AA Overall and raw model results. Bars and ranks apply to each benchmark; scales are not interchangeable.');
+  benchmarks('Model Capability · AA v5.0', ['intelligence', ...capabilityKeys], 'Published AA v5.0 overall and nine component results. Different scales are not interchangeable; the overall is not recomputed from displayed component scores.');
   const harness = section('Agent Harness', 'Harness and effort configuration as recorded in the source data.'), harnessRow = element('div', 'comparison-metric');
   for (const model of models) { const card = element('div', 'metric-card harness-card', model.harness ?? '—'); addProvenance(card, model, ['harness']); harnessRow.append(card); } harness.append(harnessRow);
-  benchmarks('Coding Agent Performance', agentKeys, 'Best available is scoped to reported results, including ties; missing results are not ranked.');
-  const indexSection = section('AA Coding Agent Index v1.5 · Recomputed', agentIndexNote);
+  benchmarks('Coding Agent Performance · v2.0', ['agent_index', ...agentKeys], 'Best available is scoped to reported results, including ties; missing results are not ranked.');
+  const indexSection = section('AA Coding Agent Index v2.0 · Recomputed', agentIndexNote);
   const indexSource = element('a', 'analysis-note', 'AA official methodology ↗');
   indexSource.href = agentIndexMethodologyUrl; indexSource.target = '_blank'; indexSource.rel = 'noopener noreferrer';
   const indexRow = element('div', 'comparison-metric');
@@ -76,7 +76,7 @@ export function renderComparison(dialog: HTMLDialogElement, models: Model[], der
     indexRow.append(card);
   }
   indexSection.append(indexSource, indexRow);
-  const impact = section('Model → Harness Impact', deltaNote), impactRow = element('div', 'comparison-metric');
+  const impact = section('Standard → Agent Harness', deltaNote), impactRow = element('div', 'comparison-metric');
   for (const model of models) {
     const delta = derived.get(model.id)!.delta, card = element('div', 'metric-card');
     card.append(element('small', '', 'Terminal-Bench 4.0'), element('strong', '', `${formatMetric('terminal_model', numeric(model.terminal_model))} → ${formatMetric('terminal_harness', numeric(model.terminal_harness))}`), element('span', delta === null ? 'na' : delta > 0 ? 'delta-positive' : delta < 0 ? 'delta-negative' : '', delta === null ? 'Δ —' : `Δ ${delta > 0 ? '+' : ''}${Number(delta.toFixed(2))} pts`)); impactRow.append(card);
@@ -84,7 +84,7 @@ export function renderComparison(dialog: HTMLDialogElement, models: Model[], der
   impact.append(impactRow);
   const prices = section('API Price', 'USD per 1M tokens · Input / Output. Task costs come from the dataset, not an estimate from this price.'), priceRow = element('div', 'comparison-metric');
   for (const model of models) { const card = element('div', 'metric-card'), price = element('strong', '', `$${model.input_price} / $${model.output_price}`); addProvenance(price, model, ['input_price', 'output_price']); card.append(price); priceRow.append(card); } prices.append(priceRow);
-  benchmarks('Task Efficiency', ['tokens_per_task', 'cost_per_task'], 'Lower is better. API price, tokens and task cost remain distinct measurements.');
+  benchmarks('Task Efficiency', ['tokens_per_task', 'cost_per_task', 'time_per_task'], 'Lower is better. API price, tokens and task cost remain distinct measurements.');
   const valueSection = section('Value Index · Internal', valueNote), valueRow = element('div', 'comparison-metric');
   const values = models.flatMap(model => derived.get(model.id)!.value === null ? [] : [derived.get(model.id)!.value!]);
   for (const model of models) {

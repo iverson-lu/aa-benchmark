@@ -1,0 +1,449 @@
+{
+  "checkedDate": "2026-10-28",
+  "version": "5.0",
+  "methodologyUrl": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+  "models": [
+    {
+      "id": "claude-opus-5-5",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-claude-sonnet-5-5",
+      "modelColumn": "AnthropicClaude Opus 5.5 (Max, Default Fallback)",
+      "scores": {
+        "intelligence": 58,
+        "briefcase": 1800,
+        "automation": 70,
+        "gdp_pdf": 26,
+        "frontier_code": 46,
+        "terminal_model": 60,
+        "omniscience": 48,
+        "hle_diamond": 68,
+        "critpt_hard": 61,
+        "terminal_science": 59
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-sonnet-5-5-vs-claude-opus-5-5",
+      "modelColumn": "AnthropicClaude Sonnet 5.5 (Max, Default Fallback)",
+      "scores": {
+        "intelligence": 54,
+        "briefcase": 1812,
+        "automation": 72,
+        "gdp_pdf": 26,
+        "frontier_code": 42,
+        "terminal_model": 64,
+        "omniscience": 30,
+        "hle_diamond": 53,
+        "critpt_hard": 56,
+        "terminal_science": 53
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-haiku-5-5-vs-claude-opus-5-5",
+      "modelColumn": "AnthropicClaude Haiku 5.5 (Max)",
+      "scores": {
+        "intelligence": 36,
+        "briefcase": 1575,
+        "automation": 35,
+        "gdp_pdf": 21,
+        "frontier_code": 35,
+        "terminal_model": 33,
+        "omniscience": 12,
+        "hle_diamond": 30,
+        "critpt_hard": 41,
+        "terminal_science": 20
+      }
+    },
+    {
+      "id": "claude-opus-5",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-vs-claude-opus-5-5",
+      "modelColumn": "AnthropicClaude Opus 5 (Max)",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1655,
+        "automation": 57,
+        "gdp_pdf": 22,
+        "frontier_code": null,
+        "terminal_model": 49,
+        "omniscience": null,
+        "hle_diamond": null,
+        "critpt_hard": null,
+        "terminal_science": 29
+      }
+    },
+    {
+      "id": "claude-sonnet-5",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-sonnet-5-vs-claude-opus-5-5",
+      "modelColumn": "AnthropicClaude Sonnet 5 (Max)",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1356,
+        "automation": 37,
+        "gdp_pdf": 13,
+        "frontier_code": null,
+        "terminal_model": 14,
+        "omniscience": null,
+        "hle_diamond": null,
+        "critpt_hard": null,
+        "terminal_science": null
+      }
+    },
+    {
+      "id": "claude-fable-5-1",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-fable-5-1-vs-claude-opus-5-5",
+      "modelColumn": "AnthropicClaude Fable 5.1 (Max, Default Fallback)",
+      "scores": {
+        "intelligence": 49,
+        "briefcase": 1669,
+        "automation": 59,
+        "gdp_pdf": 26,
+        "frontier_code": 32,
+        "terminal_model": 52,
+        "omniscience": 46,
+        "hle_diamond": 60,
+        "critpt_hard": 51,
+        "terminal_science": 43
+      }
+    },
+    {
+      "id": "gpt-6-astra",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-astra-vs-claude-opus-5-5",
+      "modelColumn": "OpenAIGPT-6 Astra (Max)",
+      "scores": {
+        "intelligence": 57,
+        "briefcase": 1568,
+        "automation": 68,
+        "gdp_pdf": 31,
+        "frontier_code": 42,
+        "terminal_model": 59,
+        "omniscience": 42,
+        "hle_diamond": 64,
+        "critpt_hard": 71,
+        "terminal_science": 63
+      }
+    },
+    {
+      "id": "gpt-6-1-sol",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-1-sol-vs-claude-opus-5-5",
+      "modelColumn": "OpenAIGPT-6.1 Sol (Max)",
+      "scores": {
+        "intelligence": 55,
+        "briefcase": 1555,
+        "automation": 65,
+        "gdp_pdf": 31,
+        "frontier_code": 41,
+        "terminal_model": 56,
+        "omniscience": 42,
+        "hle_diamond": 59,
+        "critpt_hard": 69,
+        "terminal_science": 58
+      }
+    },
+    {
+      "id": "gpt-6-sol",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-sol-vs-claude-opus-5-5",
+      "modelColumn": "OpenAIGPT-6 Sol (Max)",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1476,
+        "automation": 62,
+        "gdp_pdf": 25,
+        "frontier_code": null,
+        "terminal_model": 44,
+        "omniscience": null,
+        "hle_diamond": 45,
+        "critpt_hard": null,
+        "terminal_science": 30
+      }
+    },
+    {
+      "id": "gpt-5-6-sol",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-5-6-sol-vs-claude-opus-5-5",
+      "modelColumn": "OpenAIGPT-5.6 Sol (Max)",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1478,
+        "automation": 60,
+        "gdp_pdf": 27,
+        "frontier_code": null,
+        "terminal_model": 40,
+        "omniscience": null,
+        "hle_diamond": null,
+        "critpt_hard": 56,
+        "terminal_science": 22
+      }
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-1-terra-vs-claude-opus-5-5",
+      "modelColumn": "OpenAIGPT-6.1 Terra (Max)",
+      "scores": {
+        "intelligence": 51,
+        "briefcase": 1402,
+        "automation": 60,
+        "gdp_pdf": 29,
+        "frontier_code": 42,
+        "terminal_model": 56,
+        "omniscience": 30,
+        "hle_diamond": 47,
+        "critpt_hard": 65,
+        "terminal_science": 58
+      }
+    },
+    {
+      "id": "gpt-6-luna",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-luna-vs-claude-opus-5-5",
+      "modelColumn": "OpenAIGPT-6 Luna (Max)",
+      "scores": {
+        "intelligence": 28,
+        "briefcase": 1336,
+        "automation": 53,
+        "gdp_pdf": 23,
+        "frontier_code": 25,
+        "terminal_model": 13,
+        "omniscience": -8,
+        "hle_diamond": 22,
+        "critpt_hard": 42,
+        "terminal_science": 9
+      }
+    },
+    {
+      "id": "gpt-5-6-luna",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-5-6-luna-vs-claude-opus-5-5",
+      "modelColumn": "OpenAIGPT-5.6 Luna (Max)",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1339,
+        "automation": 50,
+        "gdp_pdf": 24,
+        "frontier_code": null,
+        "terminal_model": 12,
+        "omniscience": null,
+        "hle_diamond": null,
+        "critpt_hard": null,
+        "terminal_science": 3
+      }
+    },
+    {
+      "id": "gemini-4-argon",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-claude-opus-5-5",
+      "modelColumn": "GoogleGemini 4 Argon (High)",
+      "scores": {
+        "intelligence": 50,
+        "briefcase": 1483,
+        "automation": 78,
+        "gdp_pdf": 22,
+        "frontier_code": 26,
+        "terminal_model": 57,
+        "omniscience": 46,
+        "hle_diamond": 57,
+        "critpt_hard": 53,
+        "terminal_science": 53
+      }
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-3-8-flash-vs-claude-opus-5-5",
+      "modelColumn": "GoogleGemini 3.8 Flash (High)",
+      "scores": {
+        "intelligence": 31,
+        "briefcase": 1202,
+        "automation": 60,
+        "gdp_pdf": 21,
+        "frontier_code": 19,
+        "terminal_model": 20,
+        "omniscience": 23,
+        "hle_diamond": 33,
+        "critpt_hard": 44,
+        "terminal_science": 10
+      }
+    },
+    {
+      "id": "grok-4-7",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/grok-4-7-vs-claude-opus-5-5",
+      "modelColumn": "SpaceXAIGrok 4.7 (Xhigh)",
+      "scores": {
+        "intelligence": 34,
+        "briefcase": 1638,
+        "automation": 66,
+        "gdp_pdf": 20,
+        "frontier_code": 29,
+        "terminal_model": 26,
+        "omniscience": 31,
+        "hle_diamond": 23,
+        "critpt_hard": 32,
+        "terminal_science": 5
+      }
+    },
+    {
+      "id": "muse-spark-1-3-max",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/muse-spark-1-3-vs-claude-opus-5-5",
+      "modelColumn": "MetaMuse Spark 1.3 (Max)",
+      "scores": {
+        "intelligence": 36,
+        "briefcase": 1581,
+        "automation": 58,
+        "gdp_pdf": 27,
+        "frontier_code": 23,
+        "terminal_model": 33,
+        "omniscience": 22,
+        "hle_diamond": 34,
+        "critpt_hard": 46,
+        "terminal_science": 11
+      }
+    },
+    {
+      "id": "qwen3-8-max-0902",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/qwen3-8-max-vs-claude-opus-5-5",
+      "modelColumn": "AlibabaQwen3.8 Max (0902)",
+      "scores": {
+        "intelligence": 34,
+        "briefcase": 1608,
+        "automation": 56,
+        "gdp_pdf": 23,
+        "frontier_code": 23,
+        "terminal_model": 39,
+        "omniscience": 10,
+        "hle_diamond": 24,
+        "critpt_hard": 28,
+        "terminal_science": 12
+      }
+    },
+    {
+      "id": "mimo-v2-6-pro",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/mimo-v2-6-pro-vs-claude-opus-5-5",
+      "modelColumn": "XiaomiMiMo-V2.6-Pro",
+      "scores": {
+        "intelligence": 30,
+        "briefcase": 1511,
+        "automation": 59,
+        "gdp_pdf": 19,
+        "frontier_code": 24,
+        "terminal_model": 35,
+        "omniscience": -4,
+        "hle_diamond": 15,
+        "critpt_hard": 34,
+        "terminal_science": 6
+      }
+    },
+    {
+      "id": "mimo-v2-6-flash",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/mimo-v2-6-flash-vs-claude-opus-5-5",
+      "modelColumn": "XiaomiMiMo-V2.6-Flash",
+      "scores": {
+        "intelligence": 27,
+        "briefcase": 1486,
+        "automation": 64,
+        "gdp_pdf": 9,
+        "frontier_code": 22,
+        "terminal_model": 23,
+        "omniscience": -11,
+        "hle_diamond": 14,
+        "critpt_hard": 30,
+        "terminal_science": 4
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/deepseek-v4-1-flash-vs-claude-opus-5-5",
+      "modelColumn": "DeepSeekDeepSeek V4.1 Flash (Max)",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1417,
+        "automation": 69,
+        "gdp_pdf": 13,
+        "frontier_code": null,
+        "terminal_model": 27,
+        "omniscience": null,
+        "hle_diamond": 19,
+        "critpt_hard": null,
+        "terminal_science": 9
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/kimi-k3-vs-claude-opus-5-5",
+      "modelColumn": "KimiKimi K3 (Max)",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1498,
+        "automation": 58,
+        "gdp_pdf": 22,
+        "frontier_code": null,
+        "terminal_model": 13,
+        "omniscience": null,
+        "hle_diamond": 27,
+        "critpt_hard": 40,
+        "terminal_science": 8
+      }
+    },
+    {
+      "id": "glm-5-3",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/glm-5-3-vs-claude-opus-5-5",
+      "modelColumn": "Z AIGLM-5.3 (Max)",
+      "scores": {
+        "intelligence": 32,
+        "briefcase": 1504,
+        "automation": 62,
+        "gdp_pdf": 11,
+        "frontier_code": 22,
+        "terminal_model": 42,
+        "omniscience": 6,
+        "hle_diamond": 18,
+        "critpt_hard": 34,
+        "terminal_science": 10
+      }
+    },
+    {
+      "id": "glm-5-3-flash",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/glm-5-3-flash-vs-claude-opus-5-5",
+      "modelColumn": "Z AIGLM-5.3-Flash",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1450,
+        "automation": 60,
+        "gdp_pdf": 15,
+        "frontier_code": null,
+        "terminal_model": 33,
+        "omniscience": 1,
+        "hle_diamond": 18,
+        "critpt_hard": null,
+        "terminal_science": 5
+      }
+    },
+    {
+      "id": "qwen3-8-flash-next",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/qwen3-8-flash-next-vs-claude-opus-5-5",
+      "modelColumn": "AlibabaQwen3.8-Flash-Next",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1574,
+        "automation": 56,
+        "gdp_pdf": 16,
+        "frontier_code": null,
+        "terminal_model": 25,
+        "omniscience": -12,
+        "hle_diamond": 16,
+        "critpt_hard": null,
+        "terminal_science": null
+      }
+    },
+    {
+      "id": "qwen3-8-27b-xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/qwen3-8-27b-vs-qwen3-8-max-0803",
+      "modelColumn": "AlibabaQwen3.8 27B (Xhigh)",
+      "scores": {
+        "intelligence": 20,
+        "briefcase": 1393,
+        "automation": 48,
+        "gdp_pdf": 16,
+        "frontier_code": 15,
+        "terminal_model": 6,
+        "omniscience": -6,
+        "hle_diamond": 15,
+        "critpt_hard": 4,
+        "terminal_science": 0
+      }
+    }
+  ]
+}

@@ -8,6 +8,7 @@ export function formatMetric(key: MetricKey, value: number | null): string {
   if (value === null) return '—';
   if (key === 'tokens_per_task') return value >= 1e6 ? `${Number((value / 1e6).toFixed(2))}M` : value >= 1e3 ? `${Number((value / 1e3).toFixed(2))}K` : String(value);
   if (key === 'cost_per_task') return `$${value.toFixed(2)}`;
+  if (key === 'time_per_task') return value >= 3600 ? `${Number((value / 3600).toFixed(2))}h` : `${Number((value / 60).toFixed(1))}m`;
   return String(value);
 }
 export function button(text: string, action: () => void, className = 'btn ghost'): HTMLButtonElement {

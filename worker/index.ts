@@ -1,5 +1,6 @@
 import type { Model, Snapshot } from '../src/shared';
 import { provenance } from '../data/provenance';
+import { legacyModels } from '../data/legacy-snapshot';
 interface Env { DB: D1Database; ICONS: R2Bucket; ASSETS: Fetcher }
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
@@ -14,12 +15,11 @@ export default {
         const dates = results.map(m => m.data_date).sort();
         const snapshot: Snapshot = { models: results.map(model => ({
           ...model,
-          // Keep provenance attached to factual values only; null agent cells
-          // remain clean em dashes instead of implying a source for no result.
-          provenance: Object.fromEntries(Object.entries(provenance[model.id] ?? {}).filter(([key]) =>
-            model[key as keyof Model] !== null && model[key as keyof Model] !== undefined
+          // Explicitly sourced missing statuses explain absent v5.0 scores.
+          provenance: Object.fromEntries(Object.entries(provenance[model.id] ?? {}).filter(([key, metadata]) =>
+            (model[key as keyof Model] !== null && model[key as keyof Model] !== undefined) || metadata?.status === 'Not published'
           ))
-        })), dataDate: dates.at(-1) ?? null };
+        })), dataDate: dates.at(-1) ?? null, legacyModels };
         return Response.json(snapshot, { headers: { 'Cache-Control': 'no-store' } });
       } catch (error) {
         console.error('D1 query failed', error);

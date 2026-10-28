@@ -51,34 +51,41 @@ test('provenance supports progressive metadata and structured missing statuses w
   assert.equal(details(pending, 'intelligence').date, undefined);
 });
 test('Terminal-Bench harness delta uses percentage points and requires both paired values', () => {
-  assert.equal(harnessDelta(model('a', { terminal_model: 56, terminal_harness: 55, scicode: 90, deepswe: 1 })), -1);
+  assert.equal(harnessDelta(model('a', { terminal_model: 56, terminal_harness: 55, scicode: 90, frontier_agent: 1 })), -1);
   assert.equal(harnessDelta(model('a', { terminal_model: 0, terminal_harness: { value: 8 } })), 8);
   assert.equal(harnessDelta(model('a', { terminal_model: 50, terminal_harness: 50 })), 0);
   assert.equal(harnessDelta(model('a', { terminal_model: 50 })), null);
-  assert.equal(harnessDelta(model('a', { scicode: 50, deepswe: 60 })), null);
+  assert.equal(harnessDelta(model('a', { scicode: 50, frontier_agent: 60 })), null);
 });
-test('AA Coding Agent Index v1.5 is the equal-weight mean of all three percentages', () => {
-  assert.equal(codingAgentIndex(model('a', { deepswe: 73, terminal_harness: 55, swe_atlas: 61 })), 63);
-  assert.equal(codingAgentIndex(model('b', { deepswe: 79, terminal_harness: 56, swe_atlas: 56 })), 191 / 3);
-  assert.equal(codingAgentIndex(model('zero', { deepswe: 0, terminal_harness: 0, swe_atlas: 0 })), 0);
-  assert.equal(codingAgentIndex(model('max', { deepswe: 100, terminal_harness: 100, swe_atlas: 100 })), 100);
-  assert.equal(codingAgentIndex(model('structured', { deepswe: { value: 73 }, terminal_harness: 55, swe_atlas: 61 })), 63);
-  for (const value of [null, -1, 101, NaN, Infinity]) assert.equal(codingAgentIndex(model('invalid', { deepswe: 73, terminal_harness: 55, swe_atlas: value })), null);
-  assert.equal(codingAgentIndex(model('two', { deepswe: 73, terminal_harness: 55 })), null);
+test('AA Coding Agent Index v2.0 is the equal-weight mean of all three percentages', () => {
+  assert.equal(codingAgentIndex(model('a', { frontier_agent: 73, terminal_harness: 55, swe_atlas_aa: 61 })), 63);
+  assert.equal(codingAgentIndex(model('b', { frontier_agent: 79, terminal_harness: 56, swe_atlas_aa: 56 })), 191 / 3);
+  assert.equal(codingAgentIndex(model('zero', { frontier_agent: 0, terminal_harness: 0, swe_atlas_aa: 0 })), 0);
+  assert.equal(codingAgentIndex(model('max', { frontier_agent: 100, terminal_harness: 100, swe_atlas_aa: 100 })), 100);
+  assert.equal(codingAgentIndex(model('structured', { frontier_agent: { value: 73 }, terminal_harness: 55, swe_atlas_aa: 61 })), 63);
+  for (const value of [null, -1, 101, NaN, Infinity]) assert.equal(codingAgentIndex(model('invalid', { frontier_agent: 73, terminal_harness: 55, swe_atlas_aa: value })), null);
+  assert.equal(codingAgentIndex(model('two', { frontier_agent: 73, terminal_harness: 55 })), null);
 });
 test('Index is independent of reference population and filtering', () => {
-  const a = model('a', { deepswe: 73, terminal_harness: 55, swe_atlas: 61 });
-  const other = model('other', { deepswe: 100, terminal_harness: 100, swe_atlas: 100 });
+  const a = model('a', { frontier_agent: 73, terminal_harness: 55, swe_atlas_aa: 61 });
+  const other = model('other', { frontier_agent: 100, terminal_harness: 100, swe_atlas_aa: 100 });
   assert.equal(derive([a]).get('a').agentIndex, derive([a, other]).get('a').agentIndex);
   assert.equal(derive([a]).get('a').agentIndex, 63);
 });
+test('Agent v2.0 excludes legacy results and model-side FrontierCode 2.0', () => {
+  const legacy = model('legacy', { deepswe: 100, swe_atlas: 100, frontier_code: 100, terminal_harness: 80, cost_per_task: 1 });
+  assert.equal(codingAgentIndex(legacy), null);
+  assert.equal(derive([legacy]).get('legacy').value, null);
+  const current = model('terra', { frontier_agent: 42, terminal_harness: 48, swe_atlas_aa: 54, deepswe: 100, swe_atlas: 100, frontier_code: 99 });
+  assert.equal(codingAgentIndex(current), 48);
+});
 test('Internal Value Index uses the official-formula index/cost and scales to 100', () => {
-  const population = [model('a', { deepswe: 10, terminal_harness: 20, swe_atlas: 30, cost_per_task: 4 }), model('b', { deepswe: 20, terminal_harness: 40, swe_atlas: 60, cost_per_task: 2 }), model('c', { deepswe: 15, terminal_harness: 30, swe_atlas: 45, cost_per_task: 1 }), model('d', { deepswe: 15, terminal_harness: 30, swe_atlas: 45, cost_per_task: 0 }), model('e', { deepswe: 15, terminal_harness: 30, swe_atlas: 45, cost_per_task: -1 }), model('f', { deepswe: 15, cost_per_task: 1 }), model('two', { deepswe: 15, terminal_harness: 30, cost_per_task: 1 })];
+  const population = [model('a', { frontier_agent: 10, terminal_harness: 20, swe_atlas_aa: 30, cost_per_task: 4 }), model('b', { frontier_agent: 20, terminal_harness: 40, swe_atlas_aa: 60, cost_per_task: 2 }), model('c', { frontier_agent: 15, terminal_harness: 30, swe_atlas_aa: 45, cost_per_task: 1 }), model('d', { frontier_agent: 15, terminal_harness: 30, swe_atlas_aa: 45, cost_per_task: 0 }), model('e', { frontier_agent: 15, terminal_harness: 30, swe_atlas_aa: 45, cost_per_task: -1 }), model('f', { frontier_agent: 15, cost_per_task: 1 }), model('two', { frontier_agent: 15, terminal_harness: 30, cost_per_task: 1 })];
   const derived = derive(population);
   assert.equal(derived.get('a').value, 100 * 5 / 30); assert.equal(derived.get('b').value, 100 * 20 / 30); assert.equal(derived.get('c').value, 100);
   for (const id of ['d', 'e', 'f', 'two']) assert.equal(derived.get(id).value, null);
   assert.equal(derived.get('c').coverage, 3);
-  assert.equal(derive([model('zero', { deepswe: 0, terminal_harness: 0, swe_atlas: 0, cost_per_task: 1 })]).get('zero').value, 0);
+  assert.equal(derive([model('zero', { frontier_agent: 0, terminal_harness: 0, swe_atlas_aa: 0, cost_per_task: 1 })]).get('zero').value, 0);
   assert.deepEqual(derive([]), new Map());
 });
 test('Pareto handles tradeoffs, equal cost, equal capability and duplicate points', () => {
@@ -93,11 +100,19 @@ test('ranks preserve ties and summaries do not infer a winner from missing data'
   assert.deepEqual(winners(models, model => numeric(model.intelligence)), []);
   assert.equal(winners([model('a', { intelligence: 70 }), model('b', { intelligence: 70 })], model => numeric(model.intelligence)).length, 2);
 });
-test('all six presets map unique valid columns and preserve original All ordering', () => {
-  assert.equal(Object.keys(views).length, 6); assert.equal(validView(null), 'overview'); assert.equal(validView('bad'), 'overview'); assert.equal(validView('agent'), 'agent');
-  assert.deepEqual(views.all.columns, ['name', 'provider', 'price', ...metrics.flatMap(metric => metric.key === 'deepswe' ? ['harness', metric.key] : [metric.key])]);
+test('current views expose v5.0 benchmarks and isolate historical evaluations', () => {
+  assert.equal(Object.keys(views).length, 6); assert.equal(validView(null), 'overview'); assert.equal(validView('coding'), 'overview'); assert.equal(validView('bad'), 'overview'); assert.equal(validView('agent'), 'agent');
+  assert.deepEqual(views.all.columns, ['name', 'provider', 'price', ...metrics.filter(metric => metric.group !== 'legacy').flatMap(metric => metric.key === 'agent_index' ? ['harness', metric.key] : [metric.key])]);
+  const current = ['briefcase', 'automation', 'gdp_pdf', 'frontier_code', 'terminal_model', 'terminal_science', 'critpt_hard', 'omniscience', 'hle_diamond'];
+  for (const key of current) assert.ok(views.capability.columns.includes(key));
+  assert.deepEqual(views.overview.columns, ['name', 'provider', 'price', 'intelligence', 'briefcase', 'hle_diamond', 'terminal_model', 'harness', 'agent_index', 'terminal_harness']);
+  assert.equal(views.all.label, 'All');
+  assert.equal(views.agent.columns.some(key => ['cost_per_task', 'tokens_per_task', 'time_per_task', 'terminal_model', 'delta'].includes(key)), false);
+  assert.ok(views.capability.columns.every(key => column(key).group !== 'agent'));
+  assert.equal(column('intelligence', true).unit, '(v4.3.2)');
+  assert.equal(views.legacy.columns.length, 15);
+  for (const key of ['hle', 'gdpval', 'scicode']) { assert.ok(views.legacy.columns.includes(key)); assert.ok(!views.all.columns.includes(key)); assert.ok(!views.overview.columns.includes(key)); }
   for (const preset of Object.values(views)) { assert.equal(new Set(preset.columns).size, preset.columns.length); for (const key of preset.columns) assert.ok(column(key)?.label, key); }
-  for (const preset of ['coding', 'agent']) assert.ok(views[preset].columns.includes('delta'));
   assert.ok(views.efficiency.columns.includes('value'));
 });
 
