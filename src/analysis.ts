@@ -1,11 +1,11 @@
 import { type MetricValue, type Model } from './shared';
 
 export const agentKeys = ['frontier_agent', 'terminal_harness', 'swe_atlas_aa'] as const;
-export const capabilityKeys = ['briefcase', 'automation', 'gdp_pdf', 'frontier_code', 'terminal_model', 'terminal_science', 'critpt_hard', 'omniscience', 'hle_diamond'] as const;
+export const capabilityKeys = ['briefcase', 'automation', 'gdp_pdf', 'frontier_code', 'terminal_model', 'terminal_science', 'frontier_physics', 'omniscience', 'hle_diamond'] as const;
 export const agentIndexMethodologyUrl = 'https://artificialanalysis.ai/methodology/coding-agents-benchmarking';
-export const agentIndexNote = 'AA Coding Agent Index v2.0 (recomputed using the official formula) = (FrontierCode v1.1 + Terminal-Bench 4.0 Harness + SWE-Atlas-QnA-AA) / 3. The three benchmarks have equal weight, without min–max normalization. All three valid scores (0–100) are required; otherwise the result is N/A. Recomputed values use the stored display scores and may differ slightly from AA’s full-precision index due to rounding. Filters do not change a model’s index. Each result represents the recorded harness / effort configuration.';
+export const agentIndexNote = 'AA Coding Agent Index v2.1 (recomputed using the official formula) = (FrontierCode-AA 2.0 + Terminal-Bench 4.1 Harness + SWE-Atlas-QnA-AA) / 3. The three benchmarks have equal weight, without min–max normalization. All three valid scores (0–100) are required; otherwise the result is N/A. Recomputed values use the stored display scores and may differ slightly from AA’s full-precision index due to rounding. Filters do not change a model’s index. Each result represents the recorded harness / effort configuration.';
 export const valueNote = 'Internal Value Index = (AA Coding Agent Index recomputed using the official formula / Cost per Task), scaled to 0–100 against the largest valid ratio in the full snapshot. Requires a positive task cost and all 3 agent metrics. This cost-efficiency ratio is an internal derived metric, not an AA-published index.';
-export const deltaNote = 'Harness Δ compares the same benchmark under the standardized mini-swe-agent harness versus the selected coding-agent harness. It should not be interpreted as a universal measure of harness quality. Terminal-Bench 4.0 Agent Harness minus Standard Harness, in percentage points; settings may differ.';
+export const deltaNote = 'Terminal-Bench 4.1 score with the agent minus the standard harness score, in percentage points. Reasoning settings may differ.';
 
 export function numeric(value: MetricValue | undefined): number | null {
   const number = typeof value === 'object' && value !== null ? value.value : value;
@@ -17,15 +17,15 @@ export function normalize(value: number, values: number[]): number {
 }
 export function codingAgentIndex(model: Model): number | null {
   const scores = agentKeys.map(key => numeric(model[key]));
-  // AA v2.0 averages the three benchmark percentage scores with equal benchmark
+  // AA v2.1 averages the three benchmark percentage scores with equal benchmark
   // weight, not task-count weight or population-relative normalization.
   // Do not invent an index for incomplete coverage or round before ranking.
   if (scores.some(value => value === null || value < 0 || value > 100)) return null;
   return (scores as number[]).reduce((sum, value) => sum + value, 0) / agentKeys.length;
 }
 export function harnessDelta(model: Model): number | null {
-  const raw = numeric(model.terminal_model), agent = numeric(model.terminal_harness);
-  return raw === null || agent === null ? null : agent - raw;
+  const standard = numeric(model.terminal_model), agent = numeric(model.terminal_harness);
+  return standard === null || agent === null ? null : agent - standard;
 }
 export interface Derived { agentIndex: number | null; coverage: number; value: number | null; delta: number | null }
 export function derive(population: Model[]): Map<string, Derived> {

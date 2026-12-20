@@ -6,33 +6,33 @@
 
 ## 模型决策功能与计算口径
 
-历史完整快照存于 `data/2026-10-10-v4-3-2-snapshot.json`，来源元数据为 `data/legacy-provenance.ts`，恢复自提交 d6b74eb。旧 Model 与 Agent 数值一起展示，不与当前 v5.0 / Agent v2.0 数值混合。
+开放权重模型的参数量记录在 `data/open-parameters.json`。B 表示十亿，T 表示万亿，A 表示每个生成 token 激活的参数量。参数标签可搜索，点击可查看模型卡。参数规模按 AA 和厂商模型卡的标称值展示，特殊统计口径见悬停说明。
 
-Coding Agent 已更新到 v2.0。来源与所选 Agent / 模型 / effort 见 `data/2026-10-28-agent-v2-benchmarks.json`；16 个匹配配置有新版结果，10 个模型未找到当前匹配结果，留空并说明来源。Terra 选 Codex max，不能将 xhigh 的更低成本混入。Qwen 的 Agent 行仍未明确 0902 后缀，保留此版本不确定性说明。旧 Agent 快照见 `data/2026-10-10-agent-v1-5-archive.json`。
+历史完整快照存于 `data/2026-10-10-v4-3-2-snapshot.json`，来源元数据为 `data/legacy-provenance.ts`，恢复自提交 d6b74eb。旧 Model 与 Agent 数值一起展示，不与当前 v5.1 / Agent v2.1 数值混合。
+
+Coding Agent v2.1 按配置记录核对日期。所选 Agent、模型与推理档位见 `data/agent-v2-benchmarks.json`。52 个模型中有 33 个匹配的公开 Agent 配置，部分配置只有分数，没有任务成本。Qwen3.8 Max 的 Agent 行仍未明确 0902 后缀。Agent v2.0 快照见 `data/2026-11-13-agent-v2-0-benchmarks.json`。旧 Agent 快照见 `data/2026-10-10-agent-v1-5-archive.json`。
 
 当前表格显示 AA 发布的整数 Agent Index；图表、排名摘要和内部 Value Index 延续从三个已显示子项等权复算的口径，并明确标注，舍入可造成微小差异。已更新 Agent 成本、Token 数、任务耗时。新版 SWE-Atlas-QnA-AA 与历史 SWE-Atlas-QnA 分开保存。`scripts/update-agents.mjs` 按显式 Agent / 模型 / effort 映射刷新当前快照。
 
-2026-10-28 更新：GPT-5.6 Terra 已替换为 GPT-6.1 Terra（max），标准 API 价格为 $1 / $5 每百万输入 / 输出 token。Terra 的旧模型成绩不沿用；当前已核实 AutomationBench-AA 60%、Terminal-Bench 4.0 Model 56%，旧基准未沿用；Codex max 的 Agent v2.0 成绩已导入。
+AA Intelligence v5.1 于 2026-12-19 核对。FrontierPhysics 替换 CritPt，AutomationBench-AA 升级到 1.5，GDP.pdf 升级到 v1.1。逐模型记录见 `data/2026-12-19-aa-v5-1-benchmarks.json`，旧版保存在 `data/2026-12-16-v5-0-2-snapshot.json`。未发布的总分保持为空。
 
-AA Intelligence 已切换为官方 v5.0 发布分数，逐模型核对记录见 `data/2026-10-28-aa-v5-benchmarks.json`。比较页可能自动交换列顺序，记录保存实际匹配的模型列名称。未显示 v5.0 总分的 9 个模型留空，不能用 v4.3.2 成绩补齐。9 个新版子项已逐模型同步：AA-Briefcase v1.1、AutomationBench-AA、GDP.pdf、FrontierCode 2.0、Terminal-Bench 4.0、Terminal-Bench-Science 0.1、CritPt v2 Hard Subset、AA-Omniscience v1.1、HLE-Diamond。尚无总分的模型仍展示已有子项；未显示的分数标为 Not published，不推测发布时间。Agent v2.0 同步至 2026-10-28，旧基准保留原核验日期。
+v5.1 的九项评测覆盖 Knowledge Work、Coding、Science 和 General，各占 25%。历史 HLE、SciCode、GDPval-AA 保存在归档。完整组成与权重见 [AA 官方方法](https://artificialanalysis.ai/methodology/intelligence-benchmarking)。
 
-v5.0 含 9 个评测，Knowledge Work、Coding、Science、General 各占 25%；HLE 改为 HLE-Diamond，SciCode、GDPval-AA 等已退出综合指数。页面保留这些独立历史指标，不将其改名为新评测，也不据此自行重算综合指数。完整组成与权重见 [AA 官方方法](https://artificialanalysis.ai/methodology/intelligence-benchmarking)。Coding Agent Index 和 Value Index 的计算口径不受这次综合指数升级影响。
-
-- 模型系列（Master）：默认每条系列只显示当前快照中最新的版本，勾选“显示全部版本”展开历史，开关状态保存在 localStorage。当前 GPT Sol / Luna、Claude Opus / Sonnet 共折叠 5 个历史版本，默认 21 条，完整数据仍为 26 条。表格与成本图同步，收起历史保留已勾选模型的对比状态。Reset 清除搜索和其他筛选，保留版本开关偏好。
-- `src/families.ts` 显式维护系列 ID、名称和从新到旧的模型 ID 列表。新增同系列版本时将它加入对应列表的正确位置；不通过名称、NEW 标签、分数或快照日期推断版本关系。未配置的模型独立显示，不将 Astra / Terra、Argon / Flash、Pro / Flash 等不同产品线自动合并。先确定各系列最新版本，再执行搜索等筛选；查看旧版本需要打开历史开关。
+- 默认榜单显示 32 条，Meta 闭源组显示 Muse Wonder Full 和 Muse Ember 1.1，开放权重组显示 Muse Glimmer 1.5。Google 模型按输入价格降序排列，同价时按输出价格降序排列。勾选“显示全部版本”可查看全部 52 条，包括 Muse Wonder、Muse Spark 1.3、GPT-6.1 Sol、GPT-6.2 Astra、GPT-6 Astra、Gemini 4 Argon、Gemini 4 Hydrogen 和 Qwen3.8 27B。开关状态保存在 localStorage。表格与成本图同步，收起历史保留已勾选模型的对比状态。Reset 清除搜索和其他筛选，保留版本开关偏好。
+- `src/families.ts` 显式维护系列 ID、名称和从新到旧的模型 ID 列表。新增同系列版本时将它加入对应列表的正确位置；不通过名称、NEW 标签、分数或快照日期推断版本关系。未配置的模型独立显示，不将 Astra / Terra、Argon / Flash、Pro / Flash 等不同产品线自动合并。先确定默认可见版本，再执行搜索等筛选。其余旧版本通过历史开关查看。
 - View：Overview（新用户默认）、Model Capability、Agent、Cost Efficiency、All、Legacy · v4.3.2 · All columns。选择存于 localStorage；切换视图保留筛选及当前模型勾选状态。历史视图为原始存档，不参加当前版本的对比和效率图。Overview 展示模型侧 AA 总分，以及 AA-Briefcase（知识工作）、HLE-Diamond（通用推理与知识）、标准 harness Terminal-Bench（编程与终端任务）三个子项；Agent 侧展示综合指数与 Agent Terminal-Bench。科学类成绩保留在完整 Model Capability 视图中。Model Capability 展示模型侧总分和九个子项；Agent 只展示 Agent 配置、总分和三项成绩，成本与效率保留在 Cost Efficiency。All 展示全部当前列。Legacy · v4.3.2 · All columns 展示 2026-10-10 原始快照的完整 15 列。Coding 视图已移除，旧偏好自动回退 Overview。
 - Compare selected：选择 2–5 个模型打开对比面板，分别比较模型能力、Agent 成绩、Harness 影响、API 价格和任务效率。关闭保留勾选，移除及清空与主表同步。筛选不移除已选模型。
-- Harness Δ：仅计算 Terminal-Bench 4.0 Harness − Model 的百分比点差；任一侧缺失显示 `—`，不比较其他基准。
-- AA Coding Agent Index v2.0（按官方公式复算）：`(FrontierCode v1.1 + Terminal-Bench 4.0 Harness + SWE-Atlas-QnA-AA) / 3`。采用 [AA 官方方法](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) 的三项等权平均，不做 min–max 或百分位归一化。本地要求三项有效百分比分数齐全；缺失任一项显示 N/A，不用两项平均补齐。已有数据是公开显示的整数分数，复算值可能与 AA 使用完整精度计算的官方结果有少量舍入差异。模型指数不受其他模型或筛选影响。
+- Harness Δ 为 Terminal-Bench 4.1 的 Agent 得分减去标准配置得分，单位为百分点。缺少任一成绩时显示 `—`。
+- AA Coding Agent Index v2.1（按官方公式复算）：`(FrontierCode-AA 2.0 + Terminal-Bench 4.1 Harness + SWE-Atlas-QnA-AA) / 3`。采用 [AA 官方方法](https://artificialanalysis.ai/methodology/coding-agents-benchmarking) 的三项等权平均，不做 min–max 或百分位归一化。本地要求三项有效百分比分数齐全；缺失任一项显示 N/A，不用两项平均补齐。已有数据是公开显示的整数分数，复算值可能与 AA 使用完整精度计算的官方结果有少量舍入差异。模型指数不受其他模型或筛选影响。
 - Value Index（内部派生）：上述复算指数 / 正数 Cost per Task，再除以完整快照的最大有效比值并乘 100。缺失、零或负成本及不完整的三项成绩不计算。这一成本效率比例仍是本 App 的内部指标，未声称为 AA 官方指数。
 - Pareto：在当前图表所显示的模型中，没有另一模型成本不高于它、Coding Agent Index 不低于它，且至少一维严格更优。等成本更强的模型构成支配；完全相同的点都保留。绿色优选点始终突出，连线默认关闭，可通过“连接绿色优选点”开启；连线仅帮助观察取舍，不代表预测或连续产品。筛选 / 对比改变前沿的候选集合，不改变单个模型的指数及 Value Index 的参考快照。
-- 对比摘要：Best Overall 使用 AA Intelligence；Best Model Capability 仅在九项 v5.0 模型指标完整且逐项占优时显示。Agent / Value 摘要需要匹配的指标覆盖；任何候选缺失相应数据时不推断赢家。单项成绩仍可标记 Best available 和并列排名。
+- 对比摘要：Best Overall 使用 AA Intelligence；Best Model Capability 仅在九项 v5.1 模型指标完整且逐项占优时显示。Agent / Value 摘要需要匹配的指标覆盖；任何候选缺失相应数据时不推断赢家。单项成绩仍可标记 Best available 和并列排名。
 
 Coding Agent Index 使用 AA 官方公式复算，未冒充 AA 直接发布的精确指数；Value Index 仍为内部计算。任务成本直接使用已有数据，不从基准分数或 API 单价推算。不同 Harness、effort 和测试设置可能影响可比性。
 
 ### 渐进补充来源
 
-`data/provenance.ts` 为所有已填模型分数、Agent 成绩、任务成本、Token 数和 API 价格提供逐格来源链接，由 Worker 附加到 `/api/snapshot`，无需变更 D1 结构。每个来源弹窗都包含对应的 Artificial Analysis 对比页和方法说明；只有有值的单元格显示来源入口。
+`data/provenance.ts` 为所有已填模型分数、Agent 成绩、任务成本、Token 数和 API 价格提供逐格来源链接，由 Worker 附加到 `/api/snapshot`，无需变更 D1 结构。来源弹窗链接到评测对比页或官方发布和价格页；有来源说明的空值也可查看详情。
 
 `checkedDate` 表示来源核对日期，`data_date` 表示数据快照日期，两者均不能当作测试 / 发布日期。未知缺失原因仍显示 `—`；有来源的单元格在悬停或键盘聚焦时显示 ⓘ，默认隐藏，点击数据本身也可打开详情，支持触屏。来源字段支持 `source`、`sourceUrl`、`methodologyUrl`、`date`、`checkedDate`、`harness`、`effort`、`status` 和 `notes`，只填写已知事实。
 
@@ -96,7 +96,7 @@ npm run dev
 | `.wrangler/state/v3/r2/` | 本地 R2 存储 |
 | `dist/` | 前端构建输出 |
 
-更新数据时编辑 `data/latest.json`，保持数值为数字、缺失值为 `null`；更新图标时编辑 `icons/` 下对应文件。然后运行：
+更新数据时编辑 `data/latest.json`，保持数值为数字，缺失分数和价格为 `null`；更新图标时编辑 `icons/` 下对应文件。然后运行：
 
 ```sh
 npm run setup:local
@@ -178,6 +178,6 @@ npm run deploy
 
 ## 示例站点
 
-https://aa-benchmark.iverson-lu.workers.dev
+https://aa-benchmark.ivl-ai.com
 
 示例站点的云端资源由维护者管理；本地开发无需访问这些资源。部署到自己的账号时，请使用自己创建的 D1 数据库 ID。

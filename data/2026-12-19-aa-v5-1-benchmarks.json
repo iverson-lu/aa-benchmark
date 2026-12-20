@@ -1,0 +1,1613 @@
+{
+  "version": "5.1",
+  "methodologyUrl": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+  "models": [
+    {
+      "id": "claude-fable-5-2",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Claude Fable 5.2 (Max, Default Fallback). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/claude-fable-5-2-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/claude-fable-5-2-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 62,
+        "briefcase": 1776,
+        "automation": 81.3,
+        "terminal_model": 61.6,
+        "frontier_code": 48.8,
+        "omniscience": 67,
+        "gdp_pdf": 43.6,
+        "hle_diamond": 80.2,
+        "frontier_physics": 32.9,
+        "terminal_science": 73.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Claude Fable 5.2 (Max, Default Fallback).",
+        "input_price": 8,
+        "output_price": 40
+      }
+    },
+    {
+      "id": "claude-opus-5-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Claude Opus 5.5 (Max, Default Fallback). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 55,
+        "briefcase": 1789,
+        "automation": 64.7,
+        "terminal_model": 59.1,
+        "frontier_code": 46.9,
+        "omniscience": 48,
+        "gdp_pdf": 39.4,
+        "hle_diamond": 67.9,
+        "frontier_physics": 23.9,
+        "terminal_science": 59
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Claude Opus 5.5 (Max, Default Fallback).",
+        "input_price": 4,
+        "output_price": 20
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Claude Sonnet 5.5 (Max, Default Fallback). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/claude-sonnet-5-5-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/claude-sonnet-5-5-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 52,
+        "briefcase": 1804,
+        "automation": 69.3,
+        "terminal_model": 65.2,
+        "frontier_code": 41.9,
+        "omniscience": 30,
+        "gdp_pdf": 44,
+        "hle_diamond": 53.3,
+        "frontier_physics": 23.4,
+        "terminal_science": 53.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Claude Sonnet 5.5 (Max, Default Fallback).",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Claude Haiku 5.5 (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/claude-haiku-5-5-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/claude-haiku-5-5-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 34,
+        "briefcase": 1567,
+        "automation": 45.9,
+        "terminal_model": 33.3,
+        "frontier_code": 34.9,
+        "omniscience": 12,
+        "gdp_pdf": 35.8,
+        "hle_diamond": 29.6,
+        "frontier_physics": 5.9,
+        "terminal_science": 20
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Claude Haiku 5.5 (Max).",
+        "input_price": 0.1,
+        "output_price": 0.5
+      }
+    },
+    {
+      "id": "claude-opus-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Claude Opus 5 (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1649,
+        "automation": null,
+        "terminal_model": 49,
+        "frontier_code": 31.2,
+        "omniscience": 38,
+        "gdp_pdf": null,
+        "hle_diamond": 44.8,
+        "frontier_physics": null,
+        "terminal_science": 28.6
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Claude Opus 5 (Max).",
+        "input_price": 5,
+        "output_price": 25
+      }
+    },
+    {
+      "id": "claude-sonnet-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Claude Sonnet 5 (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1353,
+        "automation": null,
+        "terminal_model": 14.6,
+        "frontier_code": 17.6,
+        "omniscience": null,
+        "gdp_pdf": null,
+        "hle_diamond": null,
+        "frontier_physics": null,
+        "terminal_science": null
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Claude Sonnet 5 (Max).",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "claude-fable-5-1",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-1",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Claude Fable 5.1 (Max, Default Fallback). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1664,
+        "automation": null,
+        "terminal_model": 53.5,
+        "frontier_code": 31.4,
+        "omniscience": 46,
+        "gdp_pdf": null,
+        "hle_diamond": 60.1,
+        "frontier_physics": null,
+        "terminal_science": 43.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-1",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Claude Fable 5.1 (Max, Default Fallback).",
+        "input_price": 10,
+        "output_price": 50
+      }
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-6.3 Astra (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/gpt-6-3-astra-vs-claude-fable-5-2",
+        "https://artificialanalysis.ai/models/comparisons/gpt-6-3-astra-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 61,
+        "briefcase": 1750,
+        "automation": 82.4,
+        "terminal_model": 66.2,
+        "frontier_code": 48.4,
+        "omniscience": 43,
+        "gdp_pdf": 47.6,
+        "hle_diamond": 73.9,
+        "frontier_physics": 35.2,
+        "terminal_science": 82.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-6.3 Astra (Max).",
+        "input_price": 8,
+        "output_price": 40
+      }
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-6.2 Astra (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1638,
+        "automation": 80.4,
+        "terminal_model": 64.6,
+        "frontier_code": 45.4,
+        "omniscience": 50,
+        "gdp_pdf": null,
+        "hle_diamond": 72.2,
+        "frontier_physics": 26.3,
+        "terminal_science": 78.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-6.2 Astra (Max).",
+        "input_price": 8,
+        "output_price": 40
+      }
+    },
+    {
+      "id": "gpt-6-astra",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-astra",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-6 Astra (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1567,
+        "automation": null,
+        "terminal_model": 59.1,
+        "frontier_code": 42.4,
+        "omniscience": 42,
+        "gdp_pdf": null,
+        "hle_diamond": 63.8,
+        "frontier_physics": null,
+        "terminal_science": 63.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-astra",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-6 Astra (Max).",
+        "input_price": 10,
+        "output_price": 50
+      }
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-6.2 Sol (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/gpt-6-2-sol-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/gpt-6-2-sol-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 54,
+        "briefcase": 1607,
+        "automation": 68.9,
+        "terminal_model": 60.1,
+        "frontier_code": 44.4,
+        "omniscience": 40,
+        "gdp_pdf": 44.8,
+        "hle_diamond": 64,
+        "frontier_physics": 21.8,
+        "terminal_science": 67.6
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-6.2 Sol (Max).",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "gpt-6-1-sol",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-6.1 Sol (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1555,
+        "automation": null,
+        "terminal_model": 56.6,
+        "frontier_code": 40.6,
+        "omniscience": 42,
+        "gdp_pdf": null,
+        "hle_diamond": 58.8,
+        "frontier_physics": 16.1,
+        "terminal_science": 58.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-6.1 Sol (Max).",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "gpt-6-sol",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-sol",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-6 Sol (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1469,
+        "automation": null,
+        "terminal_model": 43.4,
+        "frontier_code": 35.6,
+        "omniscience": 21,
+        "gdp_pdf": null,
+        "hle_diamond": 45.2,
+        "frontier_physics": null,
+        "terminal_science": 30
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-sol",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-6 Sol (Max).",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "gpt-5-6-sol",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-sol",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-5.6 Sol (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1475,
+        "automation": null,
+        "terminal_model": 39.9,
+        "frontier_code": null,
+        "omniscience": null,
+        "gdp_pdf": null,
+        "hle_diamond": null,
+        "frontier_physics": null,
+        "terminal_science": 22.4
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-sol",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-5.6 Sol (Max).",
+        "input_price": 5,
+        "output_price": 30
+      }
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-6.1 Terra (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/gpt-6-1-terra-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/gpt-6-1-terra-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 47,
+        "briefcase": 1396,
+        "automation": 64,
+        "terminal_model": 56.6,
+        "frontier_code": 42.1,
+        "omniscience": 30,
+        "gdp_pdf": 42.6,
+        "hle_diamond": 47.3,
+        "frontier_physics": 15.1,
+        "terminal_science": 57.6
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-6.1 Terra (Max).",
+        "input_price": 1,
+        "output_price": 5
+      }
+    },
+    {
+      "id": "gpt-6-luna",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-luna",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-6 Luna (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/gpt-6-luna-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/gpt-6-luna-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 24,
+        "briefcase": 1335,
+        "automation": 45.9,
+        "terminal_model": 12.6,
+        "frontier_code": 25.2,
+        "omniscience": -8,
+        "gdp_pdf": 39.4,
+        "hle_diamond": 22.2,
+        "frontier_physics": 3.1,
+        "terminal_science": 8.6
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-luna",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-6 Luna (Max).",
+        "input_price": 0.1,
+        "output_price": 0.5
+      }
+    },
+    {
+      "id": "gpt-5-6-luna",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-luna",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GPT-5.6 Luna (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1336,
+        "automation": null,
+        "terminal_model": 11.6,
+        "frontier_code": 17.6,
+        "omniscience": -17,
+        "gdp_pdf": null,
+        "hle_diamond": 20.9,
+        "frontier_physics": null,
+        "terminal_science": 3.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-luna",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GPT-5.6 Luna (Max).",
+        "input_price": 0.2,
+        "output_price": 1.2
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-helium",
+      "checkedDate": "2026-12-19",
+      "effort": "xhigh",
+      "notes": "AA v5.1 · Gemini Helium (Xhigh). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/gemini-helium-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/gemini-helium-vs-claude-fable-5-2"
+      ],
+      "scores": {
+        "intelligence": 55,
+        "briefcase": 1753,
+        "automation": 85.2,
+        "terminal_model": 61.6,
+        "frontier_code": 40.2,
+        "omniscience": 48,
+        "gdp_pdf": 37.4,
+        "hle_diamond": 64.7,
+        "frontier_physics": 20.1,
+        "terminal_science": 59
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-helium",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Gemini Helium (Xhigh).",
+        "input_price": 1.5,
+        "output_price": 7.5
+      }
+    },
+    {
+      "id": "gemini-4-neon",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon",
+      "checkedDate": "2026-12-19",
+      "effort": "xhigh",
+      "notes": "AA v5.1 · Gemini 4 Neon (Xhigh). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 59,
+        "briefcase": 1692,
+        "automation": 89.3,
+        "terminal_model": 65.2,
+        "frontier_code": 44.4,
+        "omniscience": 55,
+        "gdp_pdf": 41,
+        "hle_diamond": 71.3,
+        "frontier_physics": 24.6,
+        "terminal_science": 70
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Gemini 4 Neon (Xhigh).",
+        "input_price": 3,
+        "output_price": 15
+      }
+    },
+    {
+      "id": "gemini-4-carbon",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon",
+      "checkedDate": "2026-12-19",
+      "effort": "high",
+      "notes": "AA v5.1 · Gemini 4 Carbon (High). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/gemini-4-carbon-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/gemini-4-carbon-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 55,
+        "briefcase": 1611,
+        "automation": 77.5,
+        "terminal_model": 66.2,
+        "frontier_code": 40.6,
+        "omniscience": 54,
+        "gdp_pdf": 41.2,
+        "hle_diamond": 69.1,
+        "frontier_physics": 12.7,
+        "terminal_science": 64.8
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Gemini 4 Carbon (High).",
+        "input_price": 4,
+        "output_price": 20
+      }
+    },
+    {
+      "id": "gemini-4-argon",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon",
+      "checkedDate": "2026-12-19",
+      "effort": "high",
+      "notes": "AA v5.1 · Gemini 4 Argon (High). AA does not report an overall score for this configuration.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/gemini-4-argon-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1481,
+        "automation": 76.6,
+        "terminal_model": 58.1,
+        "frontier_code": 25.7,
+        "omniscience": 46,
+        "gdp_pdf": null,
+        "hle_diamond": 56.7,
+        "frontier_physics": null,
+        "terminal_science": 52.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Gemini 4 Argon (High).",
+        "input_price": 4,
+        "output_price": 20
+      }
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
+      "checkedDate": "2026-12-19",
+      "effort": "high",
+      "notes": "AA v5.1 · Gemini 4 Hydrogen (High). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/gemini-4-hydrogen-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/gemini-4-hydrogen-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 47,
+        "briefcase": 1496,
+        "automation": 78.6,
+        "terminal_model": 56.1,
+        "frontier_code": 36.3,
+        "omniscience": 44,
+        "gdp_pdf": 41.8,
+        "hle_diamond": 54.9,
+        "frontier_physics": 11.4,
+        "terminal_science": 41.4
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Gemini 4 Hydrogen (High).",
+        "input_price": 1.5,
+        "output_price": 7.5
+      }
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-3-8-flash",
+      "checkedDate": "2026-12-19",
+      "effort": "high",
+      "notes": "AA v5.1 · Gemini 3.8 Flash (High). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1205,
+        "automation": null,
+        "terminal_model": 18.2,
+        "frontier_code": 18.7,
+        "omniscience": 23,
+        "gdp_pdf": null,
+        "hle_diamond": 33.1,
+        "frontier_physics": null,
+        "terminal_science": 10
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-3-8-flash",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Gemini 3.8 Flash (High).",
+        "input_price": 0.75,
+        "output_price": 3.75
+      }
+    },
+    {
+      "id": "grok-4-7",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/grok-4-7",
+      "checkedDate": "2026-12-19",
+      "effort": "xhigh",
+      "notes": "AA v5.1 · Grok 4.7 (Xhigh). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/grok-4-7-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/grok-4-7-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 34,
+        "briefcase": 1629,
+        "automation": 68.7,
+        "terminal_model": 24.2,
+        "frontier_code": 28.9,
+        "omniscience": 31,
+        "gdp_pdf": 45.2,
+        "hle_diamond": 23.2,
+        "frontier_physics": 5.7,
+        "terminal_science": 11.4
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/grok-4-7",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Grok 4.7 (Xhigh).",
+        "input_price": 2,
+        "output_price": 6
+      }
+    },
+    {
+      "id": "muse-wonder-full",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder-full",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Muse Wonder Full (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/muse-wonder-full-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/muse-wonder-full-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 46,
+        "briefcase": 1729,
+        "automation": 66.8,
+        "terminal_model": 55.6,
+        "frontier_code": 37.8,
+        "omniscience": 31,
+        "gdp_pdf": 50,
+        "hle_diamond": 48.5,
+        "frontier_physics": 15.7,
+        "terminal_science": 37.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder-full",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Muse Wonder Full (Max).",
+        "input_price": null,
+        "output_price": null
+      }
+    },
+    {
+      "id": "muse-wonder",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Muse Wonder (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/muse-wonder-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/muse-wonder-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 40,
+        "briefcase": 1659,
+        "automation": 56,
+        "terminal_model": 53.5,
+        "frontier_code": 27.9,
+        "omniscience": 25,
+        "gdp_pdf": 46.2,
+        "hle_diamond": 39,
+        "frontier_physics": 10.3,
+        "terminal_science": 25.7
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Muse Wonder (Max).",
+        "input_price": 4,
+        "output_price": 20
+      }
+    },
+    {
+      "id": "muse-spark-1-3-max",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Muse Spark 1.3 (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1581,
+        "automation": null,
+        "terminal_model": 33.3,
+        "frontier_code": 23.1,
+        "omniscience": 22,
+        "gdp_pdf": null,
+        "hle_diamond": 33.7,
+        "frontier_physics": null,
+        "terminal_science": 11
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Muse Spark 1.3 (Max).",
+        "input_price": 1.25,
+        "output_price": 4.25
+      }
+    },
+    {
+      "id": "muse-ember-1-1",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Muse Ember 1.1 (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/muse-ember-1-1-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/muse-ember-1-1-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 37,
+        "briefcase": 1568,
+        "automation": 61.4,
+        "terminal_model": 54,
+        "frontier_code": 29.7,
+        "omniscience": 7,
+        "gdp_pdf": 43,
+        "hle_diamond": 29,
+        "frontier_physics": 7,
+        "terminal_science": 27.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-ember-1-1",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Muse Ember 1.1 (Max).",
+        "input_price": 0.07,
+        "output_price": 0.35
+      }
+    },
+    {
+      "id": "muse-ember",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-ember",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Muse Ember (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1516,
+        "automation": 61,
+        "terminal_model": 41.9,
+        "frontier_code": 27,
+        "omniscience": 7,
+        "gdp_pdf": null,
+        "hle_diamond": 25.1,
+        "frontier_physics": 3.5,
+        "terminal_science": 20
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-ember",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Muse Ember (Max).",
+        "input_price": 0.1,
+        "output_price": 0.5
+      }
+    },
+    {
+      "id": "mai-code-2-1",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/mai-code-2-1",
+      "checkedDate": "2026-12-20",
+      "effort": "max",
+      "notes": "AA lists no Intelligence Index v5.1 score or component scores for MAI Code 2.1 (Max).",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": null,
+        "automation": null,
+        "terminal_model": null,
+        "frontier_code": null,
+        "omniscience": null,
+        "gdp_pdf": null,
+        "hle_diamond": null,
+        "frontier_physics": null,
+        "terminal_science": null
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/mai-code-2-1",
+        "checkedDate": "2026-12-20",
+        "notes": "No per-token API prices listed.",
+        "input_price": null,
+        "output_price": null
+      }
+    },
+    {
+      "id": "qwen4-max",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen4-max",
+      "checkedDate": "2026-12-19",
+      "effort": "xhigh",
+      "notes": "AA v5.1 · Qwen4 Max. Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/qwen4-max-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/qwen4-max-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 39,
+        "briefcase": 1679,
+        "automation": 73.6,
+        "terminal_model": 47.5,
+        "frontier_code": 26.5,
+        "omniscience": 28,
+        "gdp_pdf": 35,
+        "hle_diamond": 44.9,
+        "frontier_physics": 2.5,
+        "terminal_science": 23.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen4-max",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Qwen4 Max.",
+        "input_price": 1.5,
+        "output_price": 4.5
+      }
+    },
+    {
+      "id": "qwen3-8-max-0902",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-max",
+      "checkedDate": "2026-12-19",
+      "effort": "xhigh",
+      "notes": "AA v5.1 · Qwen3.8 Max (0902). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1594,
+        "automation": null,
+        "terminal_model": 38.9,
+        "frontier_code": 23.6,
+        "omniscience": 10,
+        "gdp_pdf": null,
+        "hle_diamond": 24,
+        "frontier_physics": null,
+        "terminal_science": 11.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-max",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Qwen3.8 Max (0902).",
+        "input_price": 2,
+        "output_price": 6
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · DeepSeek V4.1 Flash 1214 (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/deepseek-v4-1-flash-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/deepseek-v4-1-flash-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 38,
+        "briefcase": 1634,
+        "automation": 75.8,
+        "terminal_model": 53,
+        "frontier_code": 28.4,
+        "omniscience": -1,
+        "gdp_pdf": 38.8,
+        "hle_diamond": 33.1,
+        "frontier_physics": 3.1,
+        "terminal_science": 30.5
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for DeepSeek V4.1 Flash 1214 (Max).",
+        "input_price": 0.3,
+        "output_price": 1.2
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · DeepSeek V4.1 Flash 1017 (Max). Published overall score.",
+      "checks": [],
+      "scores": {
+        "intelligence": 31,
+        "briefcase": 1570,
+        "automation": 73.5,
+        "terminal_model": 32.3,
+        "frontier_code": 28.2,
+        "omniscience": 1,
+        "gdp_pdf": 34.6,
+        "hle_diamond": 25.3,
+        "frontier_physics": 1.1,
+        "terminal_science": 12.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for DeepSeek V4.1 Flash 1017 (Max).",
+        "input_price": 0.3,
+        "output_price": 1.2
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · DeepSeek V4.1 Flash (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1414,
+        "automation": null,
+        "terminal_model": 28.3,
+        "frontier_code": null,
+        "omniscience": null,
+        "gdp_pdf": null,
+        "hle_diamond": 19.1,
+        "frontier_physics": null,
+        "terminal_science": 9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for DeepSeek V4.1 Flash (Max).",
+        "input_price": 0.3,
+        "output_price": 1.2
+      }
+    },
+    {
+      "id": "muse-glimmer-1-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-glimmer-1-5",
+      "checkedDate": "2026-12-20",
+      "effort": "xhigh",
+      "notes": "AA v5.1 · Muse Glimmer 1.5 (Xhigh)",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/muse-glimmer-1-5-vs-gemini-helium",
+        "https://artificialanalysis.ai/models/comparisons/muse-glimmer-1-5-vs-gpt-6-3-astra"
+      ],
+      "scores": {
+        "intelligence": 31,
+        "briefcase": 1545,
+        "automation": 54.7,
+        "terminal_model": 34.8,
+        "frontier_code": 26.2,
+        "omniscience": -6,
+        "gdp_pdf": 44.4,
+        "hle_diamond": 24.7,
+        "frontier_physics": 1.5,
+        "terminal_science": 18.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/muse-glimmer-1-5",
+        "checkedDate": "2026-12-20",
+        "notes": "No API prices listed for this open-weight model.",
+        "input_price": null,
+        "output_price": null
+      }
+    },
+    {
+      "id": "mimo-v2-6-pro",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+      "checkedDate": "2026-12-19",
+      "effort": null,
+      "notes": "AA v5.1 · MiMo-V2.6-Pro. Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/mimo-v2-6-pro-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/mimo-v2-6-pro-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 27,
+        "briefcase": 1508,
+        "automation": 56.2,
+        "terminal_model": 35.4,
+        "frontier_code": 24,
+        "omniscience": -4,
+        "gdp_pdf": 35.6,
+        "hle_diamond": 15.2,
+        "frontier_physics": 1.9,
+        "terminal_science": 5.7
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for MiMo-V2.6-Pro.",
+        "input_price": 0.435,
+        "output_price": 0.87
+      }
+    },
+    {
+      "id": "mimo-v2-6-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+      "checkedDate": "2026-12-19",
+      "effort": null,
+      "notes": "AA v5.1 · MiMo-V2.6-Flash. AA does not report an overall score for this configuration.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/mimo-v2-6-flash-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/mimo-v2-6-flash-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1487,
+        "automation": 52.4,
+        "terminal_model": 23.7,
+        "frontier_code": 21.6,
+        "omniscience": -11,
+        "gdp_pdf": null,
+        "hle_diamond": 13.7,
+        "frontier_physics": null,
+        "terminal_science": 4.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for MiMo-V2.6-Flash.",
+        "input_price": 0.14,
+        "output_price": 0.28
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Kimi K3.1 Pro. Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/kimi-k3-1-pro-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/kimi-k3-1-pro-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 43,
+        "briefcase": 1663,
+        "automation": 73.2,
+        "terminal_model": 68.2,
+        "frontier_code": 25.5,
+        "omniscience": 30,
+        "gdp_pdf": 50.6,
+        "hle_diamond": 37.3,
+        "frontier_physics": 5,
+        "terminal_science": 34.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Kimi K3.1 Pro.",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Kimi K3 (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1493,
+        "automation": null,
+        "terminal_model": 12.6,
+        "frontier_code": null,
+        "omniscience": null,
+        "gdp_pdf": null,
+        "hle_diamond": 26.9,
+        "frontier_physics": null,
+        "terminal_science": 8.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Kimi K3 (Max).",
+        "input_price": 3,
+        "output_price": 15
+      }
+    },
+    {
+      "id": "glm-5-3",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GLM-5.3 (Max). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1494,
+        "automation": null,
+        "terminal_model": 40.9,
+        "frontier_code": 21.6,
+        "omniscience": 6,
+        "gdp_pdf": null,
+        "hle_diamond": 17.9,
+        "frontier_physics": 2,
+        "terminal_science": 9.5
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GLM-5.3 (Max).",
+        "input_price": 1.4,
+        "output_price": 4.4
+      }
+    },
+    {
+      "id": "glm-5-3-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3-flash",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GLM-5.3-Flash (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/glm-5-3-flash-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/glm-5-3-flash-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 26,
+        "briefcase": 1446,
+        "automation": 54,
+        "terminal_model": 32.8,
+        "frontier_code": 17.2,
+        "omniscience": 1,
+        "gdp_pdf": 30.8,
+        "hle_diamond": 18.2,
+        "frontier_physics": 1.5,
+        "terminal_science": 4.8
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3-flash",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GLM-5.3-Flash (Max).",
+        "input_price": 0.15,
+        "output_price": 0.5
+      }
+    },
+    {
+      "id": "qwen3-8-flash-next",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-flash-next",
+      "checkedDate": "2026-12-19",
+      "effort": null,
+      "notes": "AA v5.1 · Qwen3.8-Flash-Next. AA does not report an overall score for this configuration.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/qwen3-8-flash-next-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/qwen3-8-flash-next-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1563,
+        "automation": 54.8,
+        "terminal_model": 24.2,
+        "frontier_code": 27.1,
+        "omniscience": -12,
+        "gdp_pdf": null,
+        "hle_diamond": 16.3,
+        "frontier_physics": null,
+        "terminal_science": 7.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-flash-next",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Qwen3.8-Flash-Next.",
+        "input_price": 0.15,
+        "output_price": 0.47
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "checkedDate": "2026-12-19",
+      "effort": "xhigh",
+      "notes": "AA v5.1 · Qwen4 35B A3B (Xhigh). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/qwen4-35b-a3b-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/qwen4-35b-a3b-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 24,
+        "briefcase": 1488,
+        "automation": 49.1,
+        "terminal_model": 21.2,
+        "frontier_code": 16.1,
+        "omniscience": 2,
+        "gdp_pdf": 31.4,
+        "hle_diamond": 11.1,
+        "frontier_physics": 2,
+        "terminal_science": 5.2
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Qwen4 35B A3B (Xhigh).",
+        "input_price": 0.06,
+        "output_price": 0.36
+      }
+    },
+    {
+      "id": "qwen3-8-27b-xhigh",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-27b",
+      "checkedDate": "2026-12-19",
+      "effort": "xhigh",
+      "notes": "AA v5.1 · Qwen3.8 27B (Xhigh). AA does not report an overall score for this configuration.",
+      "checks": [],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1391,
+        "automation": null,
+        "terminal_model": 5.6,
+        "frontier_code": 14.9,
+        "omniscience": -6,
+        "gdp_pdf": null,
+        "hle_diamond": 15.3,
+        "frontier_physics": null,
+        "terminal_science": 0.5
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-27b",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Qwen3.8 27B (Xhigh).",
+        "input_price": 0.5,
+        "output_price": 3
+      }
+    },
+    {
+      "id": "tencent-hy4",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/tencent-hy4",
+      "checkedDate": "2026-12-19",
+      "effort": null,
+      "notes": "AA v5.1 · Tencent Hy4. Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/tencent-hy4-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/tencent-hy4-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 32,
+        "briefcase": 1442,
+        "automation": 69,
+        "terminal_model": 37.9,
+        "frontier_code": 31.2,
+        "omniscience": 5,
+        "gdp_pdf": 40,
+        "hle_diamond": 32.7,
+        "frontier_physics": 4.6,
+        "terminal_science": 12.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/tencent-hy4",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Tencent Hy4.",
+        "input_price": 0.834,
+        "output_price": 2.501
+      }
+    },
+    {
+      "id": "minimax-m3-1-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · MiniMax-M3.1-Flash. AA does not report an overall score for this configuration.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/minimax-m3-1-flash-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/minimax-m3-1-flash-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1472,
+        "automation": 67.3,
+        "terminal_model": 25.8,
+        "frontier_code": 20.8,
+        "omniscience": -6,
+        "gdp_pdf": null,
+        "hle_diamond": 28.1,
+        "frontier_physics": null,
+        "terminal_science": 3.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for MiniMax-M3.1-Flash.",
+        "input_price": 0.15,
+        "output_price": 0.6
+      }
+    },
+    {
+      "id": "mistral-5-0-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/mistral-5-0-flash",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · Mistral 5 Flash (Max)",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/mistral-5-0-flash-vs-mistral-5-0-nano",
+        "https://artificialanalysis.ai/models/comparisons/mistral-5-0-flash-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 37,
+        "briefcase": 1674,
+        "automation": 79.3,
+        "terminal_model": 44.4,
+        "frontier_code": 24.9,
+        "omniscience": 8,
+        "gdp_pdf": 47.8,
+        "hle_diamond": 32.7,
+        "frontier_physics": 2.1,
+        "terminal_science": 22.9
+      },
+      "prices": {
+        "source": "Mistral AI",
+        "sourceUrl": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+        "checkedDate": "2026-12-19",
+        "notes": "Standard USD per million tokens, excluding cached input.",
+        "input_price": 0.21,
+        "output_price": 0.6
+      }
+    },
+    {
+      "id": "mistral-large-4",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/mistral-large-4",
+      "checkedDate": "2026-12-19",
+      "effort": "high",
+      "notes": "AA v5.1 · Mistral Large 4 (High). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/mistral-large-4-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/mistral-large-4-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 24,
+        "briefcase": 1344,
+        "automation": 58.8,
+        "terminal_model": 24.7,
+        "frontier_code": 15,
+        "omniscience": 5,
+        "gdp_pdf": 32.2,
+        "hle_diamond": 17.3,
+        "frontier_physics": 2,
+        "terminal_science": 4.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/mistral-large-4",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Mistral Large 4 (High).",
+        "input_price": 0.7,
+        "output_price": 2.1
+      }
+    },
+    {
+      "id": "step-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/step-5",
+      "checkedDate": "2026-12-19",
+      "effort": null,
+      "notes": "AA v5.1 · Step 5. Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/step-5-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/step-5-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 36,
+        "briefcase": 1475,
+        "automation": 63.3,
+        "terminal_model": 44.4,
+        "frontier_code": 25.1,
+        "omniscience": 32,
+        "gdp_pdf": 33.2,
+        "hle_diamond": 43.5,
+        "frontier_physics": 0.9,
+        "terminal_science": 22.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/step-5",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for Step 5.",
+        "input_price": 1,
+        "output_price": 2.7
+      }
+    },
+    {
+      "id": "glm-5-4",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · GLM-5.4 (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/glm-5-4-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/glm-5-4-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 37,
+        "briefcase": 1653,
+        "automation": 57.6,
+        "terminal_model": 46.5,
+        "frontier_code": 28.2,
+        "omniscience": 17,
+        "gdp_pdf": 42.8,
+        "hle_diamond": 36.9,
+        "frontier_physics": 2.2,
+        "terminal_science": 24.8
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for GLM-5.4 (Max).",
+        "input_price": 1.4,
+        "output_price": 4.4
+      }
+    },
+    {
+      "id": "minimax-m4",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
+      "checkedDate": "2026-12-19",
+      "effort": "max",
+      "notes": "AA v5.1 · MiniMax-M4 (Max). Published overall score.",
+      "checks": [
+        "https://artificialanalysis.ai/models/comparisons/minimax-m4-vs-gpt-6-3-astra",
+        "https://artificialanalysis.ai/models/comparisons/minimax-m4-vs-gemini-helium"
+      ],
+      "scores": {
+        "intelligence": 43,
+        "briefcase": 1625,
+        "automation": 71.4,
+        "terminal_model": 56.1,
+        "frontier_code": 32.9,
+        "omniscience": 16,
+        "gdp_pdf": 35.6,
+        "hle_diamond": 43.7,
+        "frontier_physics": 4.6,
+        "terminal_science": 43.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
+        "checkedDate": "2026-12-19",
+        "notes": "USD per million tokens for MiniMax-M4 (Max).",
+        "input_price": 0.8,
+        "output_price": 3.1
+      }
+    }
+  ]
+}

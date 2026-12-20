@@ -15,7 +15,7 @@ export default {
         const dates = results.map(m => m.data_date).sort();
         const snapshot: Snapshot = { models: results.map(model => ({
           ...model,
-          // Explicitly sourced missing statuses explain absent v5.0 scores.
+          // Explicitly sourced missing statuses explain absent v5.1 scores.
           provenance: Object.fromEntries(Object.entries(provenance[model.id] ?? {}).filter(([key, metadata]) =>
             (model[key as keyof Model] !== null && model[key as keyof Model] !== undefined) || metadata?.status === 'Not published'
           ))

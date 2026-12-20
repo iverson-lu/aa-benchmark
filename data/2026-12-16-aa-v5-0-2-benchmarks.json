@@ -1,0 +1,1369 @@
+{
+  "version": "5.0.2",
+  "methodologyUrl": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+  "models": [
+    {
+      "id": "claude-fable-5-2",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-2",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Claude Fable 5.2 (Max, Default Fallback). Values use AA display precision.",
+      "scores": {
+        "intelligence": 65,
+        "briefcase": 1779,
+        "automation": 76.4,
+        "terminal_model": 61.6,
+        "frontier_code": 48.8,
+        "omniscience": 67,
+        "gdp_pdf": 24.2,
+        "hle_diamond": 80.2,
+        "critpt_hard": 76.5,
+        "terminal_science": 73.3
+      },
+      "prices": {
+        "source": "Anthropic",
+        "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "checkedDate": "2026-11-11",
+        "notes": "Standard API prices. Fast mode has separate rates.",
+        "input_price": 8,
+        "output_price": 40
+      }
+    },
+    {
+      "id": "claude-opus-5-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5-5",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Claude Opus 5.5 (Max, Default Fallback). Values use AA display precision.",
+      "scores": {
+        "intelligence": 59,
+        "briefcase": 1794,
+        "automation": 69.5,
+        "terminal_model": 59.1,
+        "frontier_code": 46.9,
+        "omniscience": 48,
+        "gdp_pdf": 26.2,
+        "hle_diamond": 67.9,
+        "critpt_hard": 68,
+        "terminal_science": 59
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-vs-claude-sonnet-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 4,
+        "output_price": 20
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Claude Sonnet 5.5 (Max, Default Fallback). Values use AA display precision.",
+      "scores": {
+        "intelligence": 55,
+        "briefcase": 1810,
+        "automation": 71.8,
+        "terminal_model": 65.2,
+        "frontier_code": 41.9,
+        "omniscience": 30,
+        "gdp_pdf": 25.8,
+        "hle_diamond": 53.3,
+        "critpt_hard": 59,
+        "terminal_science": 53.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-sonnet-5-5-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-haiku-5-5",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Claude Haiku 5.5 (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 37,
+        "briefcase": 1570,
+        "automation": 35.4,
+        "terminal_model": 33.3,
+        "frontier_code": 34.9,
+        "omniscience": 12,
+        "gdp_pdf": 20.8,
+        "hle_diamond": 29.6,
+        "critpt_hard": 43.5,
+        "terminal_science": 20
+      },
+      "prices": {
+        "source": "Anthropic",
+        "sourceUrl": "https://www.anthropic.com/claude-haiku-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Prompt ≤100K tokens. Above 100K: $0.50 input / $2.50 output per million tokens.",
+        "input_price": 0.1,
+        "output_price": 0.5
+      }
+    },
+    {
+      "id": "claude-opus-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-opus-5",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Claude Opus 5 (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 44,
+        "briefcase": 1652,
+        "automation": 56.6,
+        "terminal_model": 49,
+        "frontier_code": 31.2,
+        "omniscience": 38,
+        "gdp_pdf": 21.6,
+        "hle_diamond": 44.8,
+        "critpt_hard": 50,
+        "terminal_science": 28.6
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-opus-5-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 5,
+        "output_price": 25
+      }
+    },
+    {
+      "id": "claude-sonnet-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-sonnet-5",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Claude Sonnet 5 (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1354,
+        "automation": 36.5,
+        "terminal_model": 14.6,
+        "frontier_code": 17.6,
+        "omniscience": null,
+        "gdp_pdf": 13.2,
+        "hle_diamond": null,
+        "critpt_hard": null,
+        "terminal_science": null
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-sonnet-5-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "claude-fable-5-1",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/claude-fable-5-1",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Claude Fable 5.1 (Max, Default Fallback). Values use AA display precision.",
+      "scores": {
+        "intelligence": 49,
+        "briefcase": 1668,
+        "automation": 59.4,
+        "terminal_model": 53.5,
+        "frontier_code": 31.4,
+        "omniscience": 46,
+        "gdp_pdf": 26.2,
+        "hle_diamond": 60.1,
+        "critpt_hard": 52.5,
+        "terminal_science": 43.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/claude-fable-5-1-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 10,
+        "output_price": 50
+      }
+    },
+    {
+      "id": "gpt-6-2-astra",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GPT-6.2 Astra (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 62,
+        "briefcase": 1641,
+        "automation": 77.2,
+        "terminal_model": 64.6,
+        "frontier_code": 45.4,
+        "omniscience": 50,
+        "gdp_pdf": 29.8,
+        "hle_diamond": 72.2,
+        "critpt_hard": 71.5,
+        "terminal_science": 78.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-2-sol-vs-gpt-6-2-astra",
+        "checkedDate": "2026-11-18",
+        "notes": "Published OpenAI API input/output rates per million tokens displayed in the selected Max column. Model context window is 1M tokens.",
+        "input_price": 8,
+        "output_price": 40
+      }
+    },
+    {
+      "id": "gpt-6-astra",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-astra",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GPT-6 Astra (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 57,
+        "briefcase": 1570,
+        "automation": 68.5,
+        "terminal_model": 59.1,
+        "frontier_code": 42.4,
+        "omniscience": 42,
+        "gdp_pdf": 31,
+        "hle_diamond": 63.8,
+        "critpt_hard": 70.5,
+        "terminal_science": 63.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-astra-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 10,
+        "output_price": 50
+      }
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-sol",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GPT-6.2 Sol (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 57,
+        "briefcase": 1611,
+        "automation": 71.3,
+        "terminal_model": 60.1,
+        "frontier_code": 44.4,
+        "omniscience": 40,
+        "gdp_pdf": 30,
+        "hle_diamond": 64,
+        "critpt_hard": 62.5,
+        "terminal_science": 67.6
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-2-sol-vs-gpt-6-2-astra",
+        "checkedDate": "2026-11-18",
+        "notes": "Published OpenAI API input/output rates per million tokens displayed in the selected Max column. Model context window is 1M tokens.",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "gpt-6-1-sol",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-sol",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GPT-6.1 Sol (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 55,
+        "briefcase": 1557,
+        "automation": 64.9,
+        "terminal_model": 56.6,
+        "frontier_code": 40.6,
+        "omniscience": 42,
+        "gdp_pdf": 31,
+        "hle_diamond": 58.8,
+        "critpt_hard": 69.5,
+        "terminal_science": 58.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-1-sol-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "gpt-6-sol",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-sol",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GPT-6 Sol (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 44,
+        "briefcase": 1471,
+        "automation": 61.6,
+        "terminal_model": 43.4,
+        "frontier_code": 35.6,
+        "omniscience": 21,
+        "gdp_pdf": 25.2,
+        "hle_diamond": 45.2,
+        "critpt_hard": 66.5,
+        "terminal_science": 30
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-sol-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "gpt-5-6-sol",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-sol",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GPT-5.6 Sol (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1477,
+        "automation": 60.1,
+        "terminal_model": 39.9,
+        "frontier_code": null,
+        "omniscience": null,
+        "gdp_pdf": 27.2,
+        "hle_diamond": null,
+        "critpt_hard": 60,
+        "terminal_science": 22.4
+      },
+      "prices": {
+        "source": "OpenAI",
+        "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
+        "checkedDate": "2026-12-07",
+        "notes": "Standard prices in USD per million tokens. Prompts with more than 272K input tokens use separate long-context rates.",
+        "input_price": 5,
+        "output_price": 30
+      }
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-1-terra",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GPT-6.1 Terra (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 51,
+        "briefcase": 1397,
+        "automation": 60.2,
+        "terminal_model": 56.6,
+        "frontier_code": 42.1,
+        "omniscience": 30,
+        "gdp_pdf": 28.6,
+        "hle_diamond": 47.3,
+        "critpt_hard": 68,
+        "terminal_science": 57.6
+      },
+      "prices": {
+        "source": "OpenAI",
+        "sourceUrl": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+        "checkedDate": "2026-11-11",
+        "notes": "Standard API rates per million tokens.",
+        "input_price": 1,
+        "output_price": 5
+      }
+    },
+    {
+      "id": "gpt-6-luna",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-luna",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GPT-6 Luna (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 28,
+        "briefcase": 1335,
+        "automation": 53.2,
+        "terminal_model": 12.6,
+        "frontier_code": 25.2,
+        "omniscience": -8,
+        "gdp_pdf": 22.8,
+        "hle_diamond": 22.2,
+        "critpt_hard": 42.5,
+        "terminal_science": 8.6
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-6-luna-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.1,
+        "output_price": 0.5
+      }
+    },
+    {
+      "id": "gpt-5-6-luna",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-5-6-luna",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GPT-5.6 Luna (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 24,
+        "briefcase": 1338,
+        "automation": 50.2,
+        "terminal_model": 11.6,
+        "frontier_code": 17.6,
+        "omniscience": -17,
+        "gdp_pdf": 24,
+        "hle_diamond": 20.9,
+        "critpt_hard": 30.5,
+        "terminal_science": 3.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gpt-5-6-luna-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.2,
+        "output_price": 1.2
+      }
+    },
+    {
+      "id": "gemini-4-neon",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "xhigh",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Gemini 4 Neon (Xhigh). Values use AA display precision.",
+      "scores": {
+        "intelligence": 62,
+        "briefcase": 1697,
+        "automation": 79.3,
+        "terminal_model": 65.2,
+        "frontier_code": 44.4,
+        "omniscience": 55,
+        "gdp_pdf": 28,
+        "hle_diamond": 71.3,
+        "critpt_hard": 60.5,
+        "terminal_science": 70
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-4-neon-vs-gemini-4-carbon",
+        "checkedDate": "2026-11-19",
+        "notes": "Standard API rates: $3 input / $15 output per million tokens; cached input $0.15. Google announcement: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+        "input_price": 3,
+        "output_price": 15
+      }
+    },
+    {
+      "id": "gemini-4-carbon",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": "high",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Gemini 4 Carbon (High). Values use AA display precision.",
+      "scores": {
+        "intelligence": 60,
+        "briefcase": 1611,
+        "automation": 77.8,
+        "terminal_model": 66.2,
+        "frontier_code": 40.6,
+        "omniscience": 54,
+        "gdp_pdf": 28.4,
+        "hle_diamond": 69.1,
+        "critpt_hard": 69,
+        "terminal_science": 64.8
+      },
+      "prices": {
+        "source": "Google",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+        "checkedDate": "2026-12-07",
+        "notes": "Standard paid API prices in USD per million tokens after the introductory period ended on November 30, 2026.",
+        "input_price": 4,
+        "output_price": 20
+      }
+    },
+    {
+      "id": "gemini-4-argon",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "high",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Gemini 4 Argon (High). Values use AA display precision.",
+      "scores": {
+        "intelligence": 51,
+        "briefcase": 1483,
+        "automation": 77.5,
+        "terminal_model": 58.1,
+        "frontier_code": 25.7,
+        "omniscience": 46,
+        "gdp_pdf": 21.8,
+        "hle_diamond": 56.7,
+        "critpt_hard": 52.5,
+        "terminal_science": 52.9
+      },
+      "prices": {
+        "source": "Google",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+        "checkedDate": "2026-12-07",
+        "notes": "Standard paid API prices in USD per million tokens after the introductory period ended on November 30, 2026.",
+        "input_price": 4,
+        "output_price": 20
+      }
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "high",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Gemini 4 Hydrogen (High). Values use AA display precision.",
+      "scores": {
+        "intelligence": 51,
+        "briefcase": 1494,
+        "automation": 74.4,
+        "terminal_model": 56.1,
+        "frontier_code": 36.3,
+        "omniscience": 44,
+        "gdp_pdf": 30,
+        "hle_diamond": 54.9,
+        "critpt_hard": 61.5,
+        "terminal_science": 41.4
+      },
+      "prices": {
+        "source": "Google",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+        "checkedDate": "2026-11-13",
+        "notes": "Standard paid Gemini API rates per million tokens across the full 1M-token context window.",
+        "input_price": 1.5,
+        "output_price": 7.5
+      }
+    },
+    {
+      "id": "gemini-3-8-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-3-8-flash",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": "high",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Gemini 3.8 Flash (High). Values use AA display precision.",
+      "scores": {
+        "intelligence": 31,
+        "briefcase": 1205,
+        "automation": 59.9,
+        "terminal_model": 18.2,
+        "frontier_code": 18.7,
+        "omniscience": 23,
+        "gdp_pdf": 21,
+        "hle_diamond": 33.1,
+        "critpt_hard": 46.5,
+        "terminal_science": 10
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/gemini-3-8-flash-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.75,
+        "output_price": 3.75
+      }
+    },
+    {
+      "id": "grok-4-7",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/grok-4-7",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "xhigh",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Grok 4.7 (Xhigh). Values use AA display precision.",
+      "scores": {
+        "intelligence": 35,
+        "briefcase": 1633,
+        "automation": 65.6,
+        "terminal_model": 24.2,
+        "frontier_code": 28.9,
+        "omniscience": 31,
+        "gdp_pdf": 20,
+        "hle_diamond": 23.2,
+        "critpt_hard": 33.5,
+        "terminal_science": 11.4
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/grok-4-7-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 2,
+        "output_price": 6
+      }
+    },
+    {
+      "id": "muse-wonder",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-wonder",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Muse Wonder (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 44,
+        "briefcase": 1659,
+        "automation": 68.1,
+        "terminal_model": 53.5,
+        "frontier_code": 27.9,
+        "omniscience": 25,
+        "gdp_pdf": 30.6,
+        "hle_diamond": 39,
+        "critpt_hard": 50.5,
+        "terminal_science": 25.7
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/kimi-k3-1-pro-vs-muse-wonder",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 4,
+        "output_price": 20
+      }
+    },
+    {
+      "id": "muse-spark-1-3-max",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-spark-1-3",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Muse Spark 1.3 (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 37,
+        "briefcase": 1581,
+        "automation": 57.9,
+        "terminal_model": 33.3,
+        "frontier_code": 23.1,
+        "omniscience": 22,
+        "gdp_pdf": 26.6,
+        "hle_diamond": 33.7,
+        "critpt_hard": 48,
+        "terminal_science": 11
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/muse-spark-1-3-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 1.25,
+        "output_price": 4.25
+      }
+    },
+    {
+      "id": "muse-ember",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/muse-ember",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Muse Ember (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 36,
+        "briefcase": 1516,
+        "automation": 68.1,
+        "terminal_model": 41.9,
+        "frontier_code": 27,
+        "omniscience": 7,
+        "gdp_pdf": 22.8,
+        "hle_diamond": 25.1,
+        "critpt_hard": 39,
+        "terminal_science": 20
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/muse-ember-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.1,
+        "output_price": 0.5
+      }
+    },
+    {
+      "id": "qwen4-max",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen4-max",
+      "checkedDate": "2026-12-07",
+      "dates": {},
+      "effort": "xhigh",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Qwen4 Max. Values use AA display precision.",
+      "scores": {
+        "intelligence": 43,
+        "briefcase": 1684,
+        "automation": 72.6,
+        "terminal_model": 47.5,
+        "frontier_code": 26.5,
+        "omniscience": 28,
+        "gdp_pdf": 26.2,
+        "hle_diamond": 44.9,
+        "critpt_hard": 43,
+        "terminal_science": 23.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen4-max",
+        "checkedDate": "2026-12-07",
+        "notes": "Published API price for Qwen4 Max, in USD per million tokens.",
+        "input_price": 1.5,
+        "output_price": 4.5
+      }
+    },
+    {
+      "id": "qwen3-8-max-0902",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-max",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "xhigh",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Qwen3.8 Max (0902). Values use AA display precision.",
+      "scores": {
+        "intelligence": 34,
+        "briefcase": 1600,
+        "automation": 56.2,
+        "terminal_model": 38.9,
+        "frontier_code": 23.6,
+        "omniscience": 10,
+        "gdp_pdf": 22.8,
+        "hle_diamond": 24,
+        "critpt_hard": 29.5,
+        "terminal_science": 11.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/qwen3-8-max-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 2,
+        "output_price": 6
+      }
+    },
+    {
+      "id": "mimo-v2-6-pro",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": null,
+      "notes": "AA Intelligence v5.0.2. Exact configuration: MiMo-V2.6-Pro. Values use AA display precision.",
+      "scores": {
+        "intelligence": 30,
+        "briefcase": 1511,
+        "automation": 58.6,
+        "terminal_model": 35.4,
+        "frontier_code": 24,
+        "omniscience": -4,
+        "gdp_pdf": 19.2,
+        "hle_diamond": 15.2,
+        "critpt_hard": 34,
+        "terminal_science": 5.7
+      },
+      "prices": {
+        "source": "Xiaomi",
+        "sourceUrl": "https://mimo.mi.com/docs/price",
+        "checkedDate": "2026-11-11",
+        "notes": "Official USD rates for the real-time API; input price is for cache misses.",
+        "input_price": 0.435,
+        "output_price": 0.87
+      }
+    },
+    {
+      "id": "mimo-v2-6-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/mimo-v2-6-flash",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": null,
+      "notes": "AA Intelligence v5.0.2. Exact configuration: MiMo-V2.6-Flash. Values use AA display precision.",
+      "scores": {
+        "intelligence": 27,
+        "briefcase": 1488,
+        "automation": 64.1,
+        "terminal_model": 23.7,
+        "frontier_code": 21.6,
+        "omniscience": -11,
+        "gdp_pdf": 9,
+        "hle_diamond": 13.7,
+        "critpt_hard": 29.5,
+        "terminal_science": 4.3
+      },
+      "prices": {
+        "source": "Xiaomi",
+        "sourceUrl": "https://mimo.mi.com/docs/price",
+        "checkedDate": "2026-11-11",
+        "notes": "Official USD rates for the real-time API; input price is for cache misses.",
+        "input_price": 0.14,
+        "output_price": 0.28
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: DeepSeek V4.1 Flash 1017 (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 32,
+        "briefcase": 1570,
+        "automation": 66.6,
+        "terminal_model": 32.3,
+        "frontier_code": 28.2,
+        "omniscience": 1,
+        "gdp_pdf": 17.2,
+        "hle_diamond": 25.3,
+        "critpt_hard": 25,
+        "terminal_science": 12.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/deepseek-v4-1-flash-1017-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.3,
+        "output_price": 1.2
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: DeepSeek V4.1 Flash (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1414,
+        "automation": 68.9,
+        "terminal_model": 28.3,
+        "frontier_code": null,
+        "omniscience": null,
+        "gdp_pdf": 12.8,
+        "hle_diamond": 19.1,
+        "critpt_hard": null,
+        "terminal_science": 9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+        "checkedDate": "2026-12-07",
+        "notes": "USD per million tokens. AA reports the median across providers serving this older checkpoint.",
+        "input_price": 0.3,
+        "output_price": 1.2
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Kimi K3.1 Pro. Values use AA display precision.",
+      "scores": {
+        "intelligence": 47,
+        "briefcase": 1671,
+        "automation": 73.3,
+        "terminal_model": 68.2,
+        "frontier_code": 25.5,
+        "omniscience": 30,
+        "gdp_pdf": 31.4,
+        "hle_diamond": 37.3,
+        "critpt_hard": 49.5,
+        "terminal_science": 34.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/kimi-k3-1-pro-vs-muse-wonder",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 2,
+        "output_price": 10
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/kimi-k3",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Kimi K3 (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": null,
+        "briefcase": 1496,
+        "automation": 58.3,
+        "terminal_model": 12.6,
+        "frontier_code": null,
+        "omniscience": null,
+        "gdp_pdf": 22,
+        "hle_diamond": 26.9,
+        "critpt_hard": 40.5,
+        "terminal_science": 8.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/kimi-k3-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 3,
+        "output_price": 15
+      }
+    },
+    {
+      "id": "glm-5-3",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GLM-5.3 (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 32,
+        "briefcase": 1497,
+        "automation": 62.2,
+        "terminal_model": 40.9,
+        "frontier_code": 21.6,
+        "omniscience": 6,
+        "gdp_pdf": 11.2,
+        "hle_diamond": 17.9,
+        "critpt_hard": 33.5,
+        "terminal_science": 9.5
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/glm-5-3-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 1.4,
+        "output_price": 4.4
+      }
+    },
+    {
+      "id": "glm-5-3-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-3-flash",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GLM-5.3-Flash (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 28,
+        "briefcase": 1447,
+        "automation": 60.4,
+        "terminal_model": 32.8,
+        "frontier_code": 17.2,
+        "omniscience": 1,
+        "gdp_pdf": 15.4,
+        "hle_diamond": 18.2,
+        "critpt_hard": 24.5,
+        "terminal_science": 4.8
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/glm-5-3-flash-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.15,
+        "output_price": 0.5
+      }
+    },
+    {
+      "id": "qwen3-8-flash-next",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-flash-next",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": null,
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Qwen3.8-Flash-Next. Values use AA display precision.",
+      "scores": {
+        "intelligence": 28,
+        "briefcase": 1566,
+        "automation": 55.9,
+        "terminal_model": 24.2,
+        "frontier_code": 27.1,
+        "omniscience": -12,
+        "gdp_pdf": 15.6,
+        "hle_diamond": 16.3,
+        "critpt_hard": 24.5,
+        "terminal_science": 7.1
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/qwen3-8-flash-next-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.15,
+        "output_price": 0.47
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "checkedDate": "2026-12-07",
+      "dates": {},
+      "effort": "xhigh",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Qwen4 35B A3B (Xhigh). Values use AA display precision.",
+      "scores": {
+        "intelligence": 25,
+        "briefcase": 1485,
+        "automation": 57.9,
+        "terminal_model": 21.2,
+        "frontier_code": 16.1,
+        "omniscience": 2,
+        "gdp_pdf": 15.6,
+        "hle_diamond": 11.1,
+        "critpt_hard": 13.5,
+        "terminal_science": 5.2
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+        "checkedDate": "2026-12-07",
+        "notes": "Published API price for Qwen4 35B A3B (Xhigh), in USD per million tokens.",
+        "input_price": 0.06,
+        "output_price": 0.36
+      }
+    },
+    {
+      "id": "qwen3-8-27b-xhigh",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen3-8-27b",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": "xhigh",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Qwen3.8 27B (Xhigh). Values use AA display precision.",
+      "scores": {
+        "intelligence": 20,
+        "briefcase": 1391,
+        "automation": 48.2,
+        "terminal_model": 5.6,
+        "frontier_code": 14.9,
+        "omniscience": -6,
+        "gdp_pdf": 16.4,
+        "hle_diamond": 15.3,
+        "critpt_hard": 4,
+        "terminal_science": 0.5
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/qwen3-8-27b-vs-qwen3-8-max-0803",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.5,
+        "output_price": 3
+      }
+    },
+    {
+      "id": "tencent-hy4",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/tencent-hy4",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": null,
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Tencent Hy4. Values use AA display precision.",
+      "scores": {
+        "intelligence": 35,
+        "briefcase": 1444,
+        "automation": 65.6,
+        "terminal_model": 37.9,
+        "frontier_code": 31.2,
+        "omniscience": 5,
+        "gdp_pdf": 21.6,
+        "hle_diamond": 32.7,
+        "critpt_hard": 39,
+        "terminal_science": 12.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/inkling-2-small-vs-tencent-hy4",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.83,
+        "output_price": 2.5
+      }
+    },
+    {
+      "id": "minimax-m3-1-flash",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
+      "checkedDate": "2026-11-30",
+      "dates": {},
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: MiniMax-M3.1-Flash. Values use AA display precision.",
+      "scores": {
+        "intelligence": 29,
+        "briefcase": 1475,
+        "automation": 72.5,
+        "terminal_model": 25.8,
+        "frontier_code": 20.8,
+        "omniscience": -6,
+        "gdp_pdf": 20.8,
+        "hle_diamond": 28.1,
+        "critpt_hard": 32.5,
+        "terminal_science": 3.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/minimax-m3-1-flash-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.15,
+        "output_price": 0.6
+      }
+    },
+    {
+      "id": "mistral-large-4",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/mistral-large-4",
+      "checkedDate": "2026-11-30",
+      "dates": {
+        "briefcase": "2026-12-07"
+      },
+      "effort": "high",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Mistral Large 4 (High). Values use AA display precision.",
+      "scores": {
+        "intelligence": 26,
+        "briefcase": 1346,
+        "automation": 57.8,
+        "terminal_model": 24.7,
+        "frontier_code": 15,
+        "omniscience": 5,
+        "gdp_pdf": 17.6,
+        "hle_diamond": 17.3,
+        "critpt_hard": 27,
+        "terminal_science": 4.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/mistral-large-4-vs-claude-opus-5-5",
+        "checkedDate": "2026-11-11",
+        "notes": "Public input and output API rates displayed on the selected AA comparison column.",
+        "input_price": 0.7,
+        "output_price": 2.1
+      }
+    },
+    {
+      "id": "step-5",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/step-5",
+      "checkedDate": "2026-12-07",
+      "dates": {},
+      "effort": null,
+      "notes": "AA Intelligence v5.0.2. Exact configuration: Step 5. Values use AA display precision.",
+      "scores": {
+        "intelligence": 40,
+        "briefcase": 1479,
+        "automation": 65.5,
+        "terminal_model": 44.4,
+        "frontier_code": 25.1,
+        "omniscience": 32,
+        "gdp_pdf": 17.8,
+        "hle_diamond": 43.5,
+        "critpt_hard": 47,
+        "terminal_science": 22.9
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/step-5",
+        "checkedDate": "2026-12-07",
+        "notes": "Published API price for Step 5, in USD per million tokens.",
+        "input_price": 1,
+        "output_price": 2.7
+      }
+    },
+    {
+      "id": "glm-5-4",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4",
+      "checkedDate": "2026-12-07",
+      "dates": {},
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: GLM-5.4 (Max). Values use AA display precision.",
+      "scores": {
+        "intelligence": 42,
+        "briefcase": 1652,
+        "automation": 69.4,
+        "terminal_model": 46.5,
+        "frontier_code": 28.2,
+        "omniscience": 17,
+        "gdp_pdf": 21.6,
+        "hle_diamond": 36.9,
+        "critpt_hard": 52,
+        "terminal_science": 24.8
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4",
+        "checkedDate": "2026-12-07",
+        "notes": "Published API price for GLM-5.4 (Max), in USD per million tokens.",
+        "input_price": 1.4,
+        "output_price": 4.4
+      }
+    },
+    {
+      "id": "minimax-m4",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
+      "checkedDate": "2026-12-07",
+      "dates": {},
+      "effort": "max",
+      "notes": "AA Intelligence v5.0.2. Exact configuration: MiniMax-M4. Values use AA display precision.",
+      "scores": {
+        "intelligence": 47,
+        "briefcase": 1629,
+        "automation": 70.6,
+        "terminal_model": 56.1,
+        "frontier_code": 32.9,
+        "omniscience": 16,
+        "gdp_pdf": 27.4,
+        "hle_diamond": 43.7,
+        "critpt_hard": 49,
+        "terminal_science": 43.3
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
+        "checkedDate": "2026-12-07",
+        "notes": "Published API price for MiniMax-M4, in USD per million tokens.",
+        "input_price": 0.8,
+        "output_price": 3.1
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "source": "Artificial Analysis",
+      "sourceUrl": "https://artificialanalysis.ai/models/comparisons/deepseek-v4-1-flash-vs-gpt-6-2-sol",
+      "checkedDate": "2026-12-16",
+      "dates": {},
+      "effort": "max",
+      "notes": "DeepSeek V4.1 Flash 1214 (Max), December 14 checkpoint.",
+      "scores": {
+        "intelligence": 41,
+        "briefcase": 1636,
+        "automation": 73.4,
+        "terminal_model": 53,
+        "frontier_code": 28.4,
+        "omniscience": -1,
+        "gdp_pdf": 22.8,
+        "hle_diamond": 33.1,
+        "critpt_hard": 42,
+        "terminal_science": 30.5
+      },
+      "prices": {
+        "source": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/comparisons/deepseek-v4-1-flash-vs-gpt-6-2-sol",
+        "checkedDate": "2026-12-16",
+        "notes": "USD per million tokens for the December 14 checkpoint.",
+        "input_price": 0.3,
+        "output_price": 1.2
+      }
+    }
+  ]
+}

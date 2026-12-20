@@ -28,6 +28,6 @@ export function column(key: ColumnKey, legacy = false): { label: string; unit: s
     price: { label: 'Price', unit: 'USD / 1M · Input / Output', group: 'meta', description: 'Published API price per million input and output tokens. Actual task cost also depends on how many tokens are used.' },
     harness: { label: 'Agent Harness', unit: '', group: 'agent', description: 'The coding-agent application and configuration used for the agent benchmark results.' },
     delta: { label: 'Harness Δ', unit: 'Terminal-Bench · pts', group: 'agent', description: 'Agent Terminal-Bench score minus the standardized mini-swe-agent score, in percentage points, where both are available. Configurations may differ.' },
-    value: { label: 'Value Index', unit: 'Internal · 0–100', group: 'agent', description: 'Internal cost efficiency based on the recomputed Coding Agent Index v2.0 divided by Agent Cost / Task. Scaled against the full snapshot; not an AA benchmark.' }
+    value: { label: 'Value Index', unit: 'Internal · 0–100', group: 'agent', description: 'Internal cost efficiency based on the recomputed Coding Agent Index v2.1 divided by Agent Cost / Task. Scaled against the full snapshot; not an AA benchmark.' }
   }[key as 'name' | 'provider' | 'price' | 'harness' | 'delta' | 'value'];
 }

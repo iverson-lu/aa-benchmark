@@ -1,6 +1,6 @@
 import { metrics, type DataKey, type Model, type Provenance } from './shared';
 import { numeric } from './analysis';
-import { element, formatMetric } from './dom';
+import { element, formatMetric, formatPrice } from './dom';
 import { column } from './views';
 
 export function details(model: Model, key: DataKey): Provenance | undefined {
@@ -35,13 +35,13 @@ export function addProvenance(target: HTMLElement, model: Model, keys: DataKey[]
       const metadata = details(model, key)!;
       const metric = metrics.some(metric => metric.key === key) ? column(key as import('./shared').MetricKey, model.snapshotVersion === '4.3.2') : undefined;
       const raw = model[key];
-      const score = key === 'harness' ? model.harness ?? '—' : key === 'input_price' || key === 'output_price' ? `$${model[key]} / 1M tokens` : formatMetric(key, numeric(model[key]));
+      const score = key === 'harness' ? model.harness ?? '—' : key === 'input_price' || key === 'output_price' ? (model[key] === null ? '—' : `${formatPrice(model[key])} / 1M tokens`) : formatMetric(key, numeric(model[key]));
       const block = element('dl');
       const field = (label: string, value: string | undefined) => { if (value) block.append(element('dt', '', label), element('dd', '', value)); };
       field('Benchmark / Data', metric ? `${metric.label} ${metric.unit}` : key.replace('_', ' '));
       field('Score / Value', score); field('Model', model.name);
       field('Harness', metadata.harness ?? (metric?.group === 'agent' ? model.harness ?? undefined : undefined));
-      field('Effort', metadata.effort); field('Source', metadata.source);
+      field('Benchmark', metadata.benchmark); field('Effort', metadata.effort); field('Source', metadata.source);
       field('Test / publication date', metadata.date); field('Source checked', metadata.checkedDate);
       field('Status', metadata.status); field('Notes', metadata.notes);
       for (const [label, url] of [['Original source', metadata.sourceUrl], ['Methodology', metadata.methodologyUrl]]) {

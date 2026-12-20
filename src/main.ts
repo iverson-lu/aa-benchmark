@@ -1,12 +1,13 @@
 import { metrics, type MetricKey, type Model, type Snapshot } from './shared';
 import { derive, numeric, deltaNote, valueNote, type Derived } from './analysis';
 import { views, validView, column, type ViewKey, type ColumnKey } from './views';
-import { element, formatMetric } from './dom';
+import { element, formatMetric, formatPrice } from './dom';
 import { addProvenance, details } from './provenance';
 import { renderChart } from './chart';
 import { renderComparison } from './compare';
-import { latestModels, modelFamily } from './families';
+import { defaultModels, modelFamily } from './families';
 import { englishModelNotes } from './model-notes';
+import { appendParameters, parameterLabel } from './parameters';
 
 function get<T extends HTMLElement>(id: string): T {
   const el = document.getElementById(id); if (!el) throw new Error(`Missing element: ${id}`); return el as T;
@@ -41,7 +42,7 @@ let view: ViewKey = 'overview';
 let chartExpanded = false;
 const selected = new Set<string>();
 const editorsPick: Record<string, string> = {
-  'gpt-6-1-sol': 'It delivers exceptionally high intelligence at a very low cost per completed task, making it our best choice for everyday work right now.'
+  'gpt-6-3-astra': 'Iverson’s choice for everyday work.'
 };
 try { view = validView(localStorage.getItem('aa-benchmark-view')); } catch { /* Storage can be disabled. */ }
 try { historyCheckbox.checked = localStorage.getItem('aa-benchmark-all-versions') === 'true'; } catch { /* Default: latest only. */ }
@@ -59,21 +60,21 @@ function filteredModels() {
   const query = search.value.trim().toLowerCase();
   // Choose the latest version before other filters, so a query or missing
   // harness does not silently promote an older version back into the table.
-  const candidates = historyCheckbox.checked ? models : latestModels(models);
+  const candidates = historyCheckbox.checked ? models : defaultModels(models);
   return candidates.filter(model => {
-    const haystack = `${model.name} ${modelFamily(model).name} ${model.provider} ${model.harness ?? ''}`.toLowerCase();
+    const haystack = `${model.name} ${modelFamily(model).name} ${model.provider} ${model.harness ?? ''} ${parameterLabel(model.id)}`.toLowerCase();
     return (!query || haystack.includes(query)) && (!provider.value || model.provider_id === provider.value) &&
       (!group.value || model.model_type === group.value) && (!harness.value || Boolean(model.harness) === (harness.value === 'yes'));
   });
 }
 function renderHeaders(columns: ColumnKey[]) {
   const groups = element('tr', 'header-groups'), headers = element('tr');
-  const names: Record<string, string> = { meta: 'Model Info', aa: 'AA Overall', model: view === 'legacy' ? 'Model Capability · Archived' : 'AA v5.0 Components', legacy: 'Legacy Benchmarks', agent: view === 'legacy' ? 'Coding Agent v1.5 · Archived' : 'Coding Agent v2.0 + Harness' };
+  const names: Record<string, string> = { meta: 'Model Info', aa: 'AA Overall', model: view === 'legacy' ? 'Model Capability · Archived' : 'AA v5.1 Components', legacy: 'Legacy Benchmarks', agent: view === 'legacy' ? 'Coding Agent v1.5 · Archived' : 'Coding Agent v2.1 + Harness' };
   const groupDescriptions: Record<string, string> = {
     meta: 'Model identity and published API pricing.',
     aa: 'Artificial Analysis’s composite Intelligence Index.',
-    model: 'Nine component evaluations in AA Intelligence Index v5.0.',
-    legacy: 'Historical benchmarks excluded from AA Intelligence Index v5.0.',
+    model: 'Nine component evaluations in AA Intelligence Index v5.1.',
+    legacy: 'Historical benchmarks excluded from AA Intelligence Index v5.1.',
     agent: 'Results for coding agents, which combine a model with an agent harness and tools.'
   };
   if (view === 'legacy') {
@@ -123,8 +124,9 @@ function nameCell(model: Model) {
   cell.dataset.family = family.id;
   if (family.versions.length > 1) name.title = `${family.name} family${model.note ? ` · ${model.note}` : ''}`;
   if (view !== 'legacy') wrapper.append(label);
+  if (model.model_type === 'open') appendParameters(name, model.id);
   wrapper.append(logo, name);
-  if (model.tag && (model.tag !== 'NEW' || model.id === 'gpt-6-1-terra')) wrapper.append(element('span', model.tag === 'NEW' ? 'tag new' : model.tag === 'PREV' ? 'tag prev' : 'tag star', model.tag));
+  if (model.tag && (model.tag !== 'NEW' || view !== 'legacy')) wrapper.append(element('span', model.tag === 'NEW' ? 'tag new' : model.tag === 'PREV' ? 'tag prev' : 'tag star', model.tag));
   const pickReason = view === 'legacy' ? undefined : editorsPick[model.id];
   if (pickReason) {
     const badge = element('span', 'tag editors-pick', "Iverson's Pick");
@@ -139,7 +141,7 @@ function nameCell(model: Model) {
 function cell(model: Model, key: ColumnKey): HTMLTableCellElement {
   if (key === 'name') return nameCell(model);
   if (key === 'provider') return element('td', 'provider col-provider', model.provider);
-  if (key === 'price') { const td = element('td', 'price col-price', `$${model.input_price} / $${model.output_price}`); addProvenance(td, model, ['input_price', 'output_price']); return td; }
+  if (key === 'price') { const td = element('td', 'price col-price', `${formatPrice(model.input_price)} / ${formatPrice(model.output_price)}`); addProvenance(td, model, ['input_price', 'output_price']); return td; }
   if (key === 'harness') { const td = element('td', model.harness ? 'harness' : 'harness na', model.harness ?? '—'); addProvenance(td, model, ['harness']); return td; }
   if (key === 'delta' || key === 'value') {
     const value = derived.get(model.id)![key];
@@ -157,12 +159,12 @@ function updateComparison() {
 }
 function render() {
   models = view === 'legacy' ? historicalModels : currentModels;
-  const title = view === 'legacy' ? 'AA Intelligence Index v4.3.2 · Archive' : 'AA Intelligence Index v5.0';
+  const title = view === 'legacy' ? 'AA Intelligence Index v4.3.2 · Archive' : 'AA Intelligence Index v5.1';
   document.querySelector('h1')!.textContent = title;
   document.title = `${title} · Model Decision Dashboard`;
   document.querySelector('.subtitle')!.textContent = view === 'legacy'
     ? `${models.length} Models · Archived Overall Score & All Columns · Coding Agent v1.5`
-    : `${models.length} Models · v5.0 Overall Score & 9 Components · Coding Agent Index v2.0`;
+    : `${models.length} Models · v5.1 Overall Score & 9 Components · Coding Agent Index v2.1`;
   const visible = filteredModels(), columns: ColumnKey[] = views[view].columns;
   renderHeaders(columns);
   const fragment = document.createDocumentFragment();
@@ -178,8 +180,8 @@ function render() {
   get('selectedCount').textContent = view === 'legacy' ? 'Historical snapshot' : `${selected.size} / 5 selected`; get('selectedCount').classList.toggle('active', view !== 'legacy' && selected.size > 0);
   const hiddenSelected = [...selected].filter(id => !visible.some(model => model.id === id)).length;
   get('selectedCount').title = hiddenSelected ? `${hiddenSelected} selected model(s) hidden by the current filters; comparison still includes them.` : '';
-  const hiddenVersions = models.length - latestModels(models).length;
-  get('versionHint').textContent = historyCheckbox.checked ? 'Showing all versions' : `Latest version per family · ${hiddenVersions} historical versions hidden`;
+  const hiddenVersions = models.length - defaultModels(models).length;
+  get('versionHint').textContent = historyCheckbox.checked ? 'Showing all versions' : `${hiddenVersions} older versions hidden`;
   compareButton.disabled = view === 'legacy' || selected.size < 2; clearButton.disabled = view === 'legacy' || selected.size === 0;
   get('noResults').classList.toggle('show', visible.length === 0);
   const chart = get('efficiencyChart'); chart.hidden = view === 'legacy' || (view !== 'efficiency' && !chartExpanded);
@@ -221,7 +223,8 @@ async function load() {
     models = currentModels;
     derived = derive(currentModels);
     const notes = [
-      'AA v5.0 overall and component scores checked 2026-10-28. The nine components cover Knowledge Work, Coding, Science and General (25% each). Not published means AA showed no score at checking time; no future publication date is assumed. Legacy Benchmarks contains old HLE, GDPval-AA and SciCode. Coding Agent v2.0 results checked 2026-10-28; older Agent results are archived. Published Agent indices are shown in the table; the chart and internal Value Index use the clearly labeled recomputation. Overall scores are published AA values, not averages of the displayed components.',
+      'Open weights use B for billions and T for trillions of parameters. A denotes active parameters per generated token in a mixture of experts (MoE). Select a size to open its model card.',
+      'AA v5.1 and Coding Agent v2.1 source check dates are available on individual cells. The nine model components cover Knowledge Work, Coding, Science and General (25% each). Unavailable scores and prices are shown as dashes. Legacy Benchmarks contains old HLE, GDPval-AA and SciCode. Published Agent indices are shown in the table; the chart and internal Value Index use the clearly labeled recomputation. Overall scores are published AA values, not averages of the displayed components.',
       ...new Set(models.map(model => model.note).filter((note): note is string => Boolean(note)))
     ]; document.querySelector('.notes')!.replaceChildren(...notes.map(note => element('div', 'note', note)));
     provider.replaceChildren(new Option('All providers', '')); const providers = new Map(models.map(model => [model.provider_id, model.provider]));

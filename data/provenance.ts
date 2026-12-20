@@ -1,6 +1,6 @@
 import { type DataKey, type Provenance } from '../src/shared';
-import intelligenceUpdate from './2026-10-28-aa-v5-benchmarks.json';
-import agentUpdate from './2026-10-28-agent-v2-benchmarks.json';
+import intelligenceUpdate from './2026-12-19-aa-v5-1-benchmarks.json';
+import agentUpdate from './agent-v2-benchmarks.json';
 
 const checkedDate = '2026-10-10';
 const modelKeys: DataKey[] = ['intelligence', 'hle', 'gdpval', 'automation', 'scicode', 'terminal_model', 'input_price', 'output_price'];
@@ -108,27 +108,24 @@ export const provenance: Record<string, Partial<Record<DataKey, Provenance>>> = 
   }
 } as Record<string, Partial<Record<DataKey, Provenance>>>;
 
-provenance['gpt-6-1-terra'] = {
-  ...provenance['gpt-6-1-terra'],
-  ...fields(['automation', 'terminal_model'], modelSources['gpt-6-1-terra'], modelMethodology, {
-    checkedDate: intelligenceUpdate.checkedDate, effort: 'max', status: 'Published',
-    notes: 'Published GPT-6.1 Terra (Max) model results. This is not a Codex harness result.'
-  }),
-  ...fields(['input_price', 'output_price'], 'https://developers.openai.com/api/docs/models/gpt-6.1-terra', modelMethodology, {
-    source: 'OpenAI', checkedDate: intelligenceUpdate.checkedDate,
-    notes: 'Standard API price per million tokens: $1 input / $5 output.'
-  })
-};
-
 // Current benchmark metadata is kept separate from historical model and agent sources.
 for (const model of intelligenceUpdate.models) {
+  const sources = provenance[model.id] ??= {};
   for (const [key, value] of Object.entries(model.scores)) {
-    provenance[model.id][key as DataKey] = {
-      source: 'Artificial Analysis', sourceUrl: model.sourceUrl,
-      methodologyUrl: intelligenceUpdate.methodologyUrl, checkedDate: intelligenceUpdate.checkedDate,
+    sources[key as DataKey] = {
+      source: model.source, sourceUrl: model.sourceUrl,
+      benchmark: key === 'terminal_model' ? 'Terminal-Bench 4.1' : undefined,
+      methodologyUrl: intelligenceUpdate.methodologyUrl, checkedDate: model.checkedDate, effort: model.effort ?? undefined,
       status: value === null ? 'Not published' : 'Published',
-      notes: 'AA v5.0 snapshot. Selected model column: ' + model.modelColumn + '. ' +
-        (value === null ? 'No value displayed on the source at checking time; the reason and publication schedule are unknown.' : 'Published display value; the overall index is not recomputed from rounded component scores.')
+      notes: model.notes
+    };
+  }
+  for (const key of ['input_price', 'output_price'] as const) {
+    sources[key] = {
+      source: model.prices.source, sourceUrl: model.prices.sourceUrl,
+      checkedDate: model.prices.checkedDate,
+      status: model.prices[key] === null ? 'Not published' : 'Published',
+      notes: model.prices.notes
     };
   }
 }
@@ -137,11 +134,12 @@ for (const model of agentUpdate.models) {
   for (const [key, value] of Object.entries({ ...model.scores, harness: model.agent })) {
     provenance[model.id][key as DataKey] = {
       source: 'Artificial Analysis', sourceUrl: model.sourceUrl,
-      methodologyUrl: agentUpdate.methodologyUrl, checkedDate: agentUpdate.checkedDate,
+      methodologyUrl: agentUpdate.methodologyUrl, checkedDate: model.checkedDate,
+      benchmark: key === 'terminal_harness' && value !== null ? 'Terminal-Bench 4.1' : undefined,
       harness: model.agent ?? undefined,
-      effort: model.modelVariant?.match(/\(([^)]+)\)$/)?.[1],
+      effort: model.effort ?? undefined,
       status: value === null ? 'Not published' : 'Published',
-      notes: `Coding Agent Index v2.0. Selected configuration: ${model.agent ?? 'No matching configuration'} / ${model.modelVariant ?? model.id}. ${model.notes}`
+      notes: model.notes
     };
   }
 }
